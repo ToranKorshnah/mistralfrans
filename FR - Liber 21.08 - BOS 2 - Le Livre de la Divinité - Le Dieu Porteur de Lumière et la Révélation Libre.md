@@ -28,7 +28,7 @@ Cette relation constitue l'une des expressions fondamentales du Dualisme Complé
 
 ## 2.2. La Naissance du Dieu issu de la Déesse
 
-La Wicca Dadhren-Coltha reconnaît la Déesse Éternelle comme la réalité divine dont naît le Deus Porteur de Lumière.
+La Wicca Dadhren-Coltha reconnaît la Déesse Éternelle comme la réalité divine dont naît le Dieu Porteur de Lumière.
 
 La naissance du Dieu ne signifie pas que la Déesse fût auparavant incomplète.
 
@@ -122,7 +122,7 @@ De ce mouvement continuel peut croître la Sagesse.
 
 ### Lumière et recherche
 
-Le Deus Porteur de Lumière ne représente pas une explication infaillible à toute question.
+Le Dieu Porteur de Lumière ne représente pas une explication infaillible à toute question.
 
 Il représente la possibilité de poser des questions.
 
@@ -152,7 +152,7 @@ Ces significations historiques doivent être distinguées de l'usage au sein de 
 
 ### L'usage propre à notre tradition
 
-La Wicca Dadhren-Coltha utilise Lucifer comme nom archétypique du Deus Porteur de Lumière.
+La Wicca Dadhren-Coltha utilise Lucifer comme nom archétypique du Dieu Porteur de Lumière.
 
 Ce choix se réfère à la Lumière, à la découverte, à la Prise de Conscience individuelle et à la Révélation Libre.
 
@@ -164,7 +164,7 @@ Il s'agit d'une interprétation religieuse et philosophique consciente au sein d
 
 ### L'étoile du matin comme symbole
 
-L'étoile du matin peut être considérée comme un symbole approprié du Deus Porteur de Lumière.
+L'étoile du matin peut être considérée comme un symbole approprié du Dieu Porteur de Lumière.
 
 Elle apparaît au ciel avant que le Soleil ne se lève.
 
@@ -174,7 +174,7 @@ Il s'agit ici d'une signification rituelle, non de l'affirmation que la planète
 
 ### Lucifer et la Révélation Libre
 
-Le Deus Porteur de Lumière n'apporte pas un ensemble clos de vérités.
+Le Dieu Porteur de Lumière n'apporte pas un ensemble clos de vérités.
 
 Il ouvre la possibilité de la découverte.
 
@@ -188,7 +188,7 @@ L'Enseignement de la Révélation Libre a déjà été traité dans le Livre I.
 
 Au sein de ce chapitre, son fondement divin est clarifié.
 
-Le Deus Porteur de Lumière est le Dieu de la Révélation sans livre sacré immuable.
+Le Dieu Porteur de Lumière est le Dieu de la Révélation sans livre sacré immuable.
 
 Il apporte la Lumière, mais ne prescrit pas quelles réponses l'humain doit accepter pour toujours.
 
@@ -222,7 +222,7 @@ Le Dieu apporte la Lumière par laquelle nous pouvons chercher ; Il ne nous pren
 
 ## 2.7. Le Dieu comme Porteur de l'Expérience Personnelle
 
-Le Deus Porteur de Lumière remplit au sein de la Wicca Dadhren-Coltha deux fonctions étroitement liées.
+Au sein de la Wicca Dadhren-Coltha, le Dieu Porteur de Lumière remplit deux fonctions étroitement liées.
 
 Il incarne le cycle de vie annuel.
 
@@ -260,7 +260,7 @@ C'est pourquoi Il peut être reconnu, dans le symbolisme rituel, comme une expre
 
 ## 2.8. La Mort du Dieu et la Transmission de l'Expérience
 
-Au sein du cycle annuel, le Deus Porteur de Lumière meurt.
+Au sein du cycle annuel, le Dieu Porteur de Lumière meurt.
 
 Sa mort ne constitue pas une destruction de la Conscience Universelle.
 
@@ -338,7 +338,7 @@ L'Enseignement complet des Deux Cycles Divins est développé plus en détail da
 
 ## 2.10. Le Dieu Porteur de Lumière et les Huit Valeurs Fondamentales
 
-Le Deus Porteur de Lumière ne se tient pas en dehors des Huit Valeurs Fondamentales.
+Le Dieu Porteur de Lumière ne se tient pas en dehors des Huit Valeurs Fondamentales.
 
 Sa signification peut être comprise en cohérence avec leur fonctionnement mutuel.
 
@@ -358,7 +358,7 @@ La Compassion conserve l'attention pour les expériences des êtres vivants.
 
 Le Chaos ouvre de nouvelles possibilités et empêche que les formes existantes soient considérées comme immuables.
 
-Le Deus Porteur de Lumière ne représente pas une seule valeur fondamentale au détriment des autres.
+Le Dieu Porteur de Lumière ne représente pas une seule valeur fondamentale au détriment des autres.
 
 Sa Révélation reçoit sa signification au sein de leur cohérence complète.
 
@@ -378,7 +378,7 @@ Son existence annuelle forme une expression mythologique des possibilités de l'
 
 Au sein de Colthara est représentée la croissance de la Prise de Conscience.
 
-Le Deus Porteur de Lumière incarne le mouvement par lequel l'expérience peut mener à la reconnaissance, à la compréhension, à la Connaissance de Soi, à l'intelligence et à la Sagesse.
+Le Dieu Porteur de Lumière incarne le mouvement par lequel l'expérience peut mener à la reconnaissance, à la compréhension, à la Connaissance de Soi, à l'intelligence et à la Sagesse.
 
 Ses expériences personnelles contribuent en fin de compte à l'Enrichissement universel.
 
@@ -402,7 +402,7 @@ Elle vit au sein de la Conscience Universelle de la Déesse.
 
 En même temps, elle possède la possibilité de parvenir à la Prise de Conscience par l'expérience personnelle et la recherche.
 
-Dans ce mouvement, elle reconnaît l'action du Deus Porteur de Lumière.
+Dans ce mouvement, elle reconnaît l'action du Dieu Porteur de Lumière.
 
 ### La Sorcière comme chercheuse
 
@@ -410,7 +410,7 @@ Il n'est pas demandé à la Sorcière de posséder déjà toutes les réponses.
 
 Elle est invitée à chercher.
 
-Le Deus Porteur de Lumière représente la liberté de découvrir de nouvelles possibilités.
+Le Dieu Porteur de Lumière représente la liberté de découvrir de nouvelles possibilités.
 
 ### La Sorcière comme humaine agissante et responsable
 
@@ -428,15 +428,15 @@ La Sorcière n'a pas besoin de recevoir la Lumière comme un ordre d'un pouvoir 
 
 Elle peut la reconnaître comme une possibilité de Prise de Conscience au sein de sa propre existence.
 
-Le Deus Porteur de Lumière ouvre la possibilité de la découverte. La Sorcière porte la responsabilité de ce qu'elle fait de cette possibilité.
+Le Dieu Porteur de Lumière ouvre la possibilité de la découverte. La Sorcière porte la responsabilité de ce qu'elle fait de cette possibilité.
 
-## 2.13. L'Invocation Rituelle du Deus Porteur de Lumière
+## 2.13. L'Invocation Rituelle du Dieu Porteur de Lumière
 
 Cette invocation peut être prononcée pendant un rituel en l'honneur du Dieu, après la formation d'Anemara et de Dadhara, ou pendant une méditation personnelle sur la Lumière, la Révélation et la Prise de Conscience.
 
 Le prêtre prononce :
 
-Deus Porteur de Lumière,
+Dieu Porteur de Lumière,
 
 Né de la Déesse Éternelle,
 
@@ -480,7 +480,7 @@ Mais au sein d'une réalité divine
 
 Qui a été enrichie par l'expérience.
 
-Deus Porteur de Lumière,
+Dieu Porteur de Lumière,
 
 Enseigne-nous à chercher sans orgueil.
 
@@ -498,7 +498,7 @@ Parce qu'elles portent des possibilités encore inconnues.
 
 Tous :
 
-Deus Porteur de Lumière,
+Dieu Porteur de Lumière,
 
 Nous reconnaissons Ta Lumière dans la découverte.
 
@@ -526,7 +526,7 @@ Qu'il en soit ainsi !
 
 ## 2.14. Considération Finale
 
-Au sein de la Wicca Dadhren-Coltha, le Deus Porteur de Lumière constitue l'expression divine de la découverte, de l'expérience personnelle et de la Prise de Conscience.
+Au sein de la Wicca Dadhren-Coltha, le Dieu Porteur de Lumière constitue l'expression divine de la découverte, de l'expérience personnelle et de la Prise de Conscience.
 
 Il est né de la Déesse Éternelle.
 
@@ -544,7 +544,7 @@ Ses expériences personnelles sont intégrées dans la Conscience Universelle de
 
 Ainsi, Son existence forme un mouvement complémentaire au sein de la Conscience éternelle de la Déesse.
 
-Le Deus Porteur de Lumière n'est pas un adversaire des Ténèbres.
+Le Dieu Porteur de Lumière n'est pas un adversaire des Ténèbres.
 
 Il est le Révélateur des possibilités.
 
