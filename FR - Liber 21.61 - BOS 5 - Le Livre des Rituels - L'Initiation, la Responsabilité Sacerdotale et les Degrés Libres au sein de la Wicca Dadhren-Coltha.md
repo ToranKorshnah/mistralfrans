@@ -126,45 +126,45 @@ Les Degrés Libres sont des possibilités organisationnelles et rituelles, non u
 ### 30.12. Un Modèle Provisoire de Trois Degrés Libres
 
 Comme point de départ pratique, un coven peut distinguer trois niveaux de responsabilité.
-Premier Degré Libre — La Sorcière comme Pratiquante Consciente.
+Sorcière Libre — La Sorcière comme Pratiquante Consciente.
 On y met l'accent sur la connaissance des fondements, la pratique rituelle sûre et la responsabilité personnelle.
-Deuxième Degré Libre — La Sorcière comme Accompagnatrice Rituelle.
+Approfondissement de la Sorcière Libre — La Sorcière comme Accompagnatrice Rituelle.
 On y met l'accent sur l'accompagnement des rituels, la coopération, l'enseignement et la sollicitude envers les participants.
-Troisième Degré Libre — La Sorcière comme Porteuse Sacerdotale de Responsabilité.
+Fonction sacerdotale Libre — La Sorcière comme Porteuse Sacerdotale de Responsabilité.
 On y met l'accent sur le leadership rituel autonome, l'accompagnement d'autrui et la responsabilité de la continuité d'un coven.
 Il s'agit d'une proposition soumise à discussion, et non d'une structure de degrés déjà établie comme obligatoire.
 
-### 30.13. Le Premier Degré Libre
+### 30.13. Le Sorcière Libre
 
-Le Premier Degré Libre peut reconnaître la maîtrise consciente des fondements religieux.
+Le Sorcière Libre peut reconnaître la maîtrise consciente des fondements religieux.
 La candidate comprend les Trois Principes Fondamentaux.
 Elle connaît les Huit Valeurs Fondamentales.
 Elle comprend la Loi d'Amour et de Volonté.
 Elle peut expliquer les Deux Arbres dans leur signification fondamentale.
 Elle connaît la fonction rituelle d'Anemara et de Dadhara.
 Elle peut participer en sécurité à des rituels.
-Le Premier Degré Libre reconnaît la préparation et la responsabilité, et non la première présence de la divinité.
+Le Sorcière Libre reconnaît la préparation et la responsabilité, et non la première présence de la divinité.
 
-### 30.14. Le Deuxième Degré Libre
+### 30.14. Le Approfondissement de la Sorcière Libre
 
-Le Deuxième Degré Libre peut être lié à l'accompagnement d'autrui.
+Le Approfondissement de la Sorcière Libre peut être lié à l'accompagnement d'autrui.
 La candidate peut préparer un rituel.
 Elle peut diriger soigneusement le Double Cercle.
 Elle peut informer les participants.
 Elle peut tenir compte des limites personnelles.
 Elle peut gérer des questions et des divergences d'opinion.
-Le Deuxième Degré Libre reconnaît la capacité à accompagner de manière responsable la coopération rituelle.
+Le Approfondissement de la Sorcière Libre reconnaît la capacité à accompagner de manière responsable la coopération rituelle.
 
-### 30.15. Le Troisième Degré Libre
+### 30.15. Le Fonction sacerdotale Libre
 
-Le Troisième Degré Libre peut être lié à la responsabilité sacerdotale.
+Le Fonction sacerdotale Libre peut être lié à la responsabilité sacerdotale.
 La candidate comprend la cosmologie.
 Elle peut accompagner des rituels.
 Elle peut dispenser l'enseignement.
 Elle peut aider à organiser un coven.
 Elle peut porter la responsabilité du bien-être des participants.
 Mais elle ne possède aucune autorité religieuse infaillible.
-Le Troisième Degré Libre reconnaît une responsabilité particulière et non une valeur Divine supérieure.
+Le Fonction sacerdotale Libre reconnaît une responsabilité particulière et non une valeur Divine supérieure.
 
 ### 30.16. Pourquoi les Degrés restent provisoires
 

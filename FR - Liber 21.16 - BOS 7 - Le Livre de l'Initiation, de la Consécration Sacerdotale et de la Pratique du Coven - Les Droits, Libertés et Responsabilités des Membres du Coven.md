@@ -54,7 +54,7 @@ Tous les êtres vivants existent au sein de cette réalité Divine.
 
 La Sorcière qui se relie consciemment à la Déesse et au Dieu ne devient donc pas un être d'une valeur humaine supérieure à celle des autres.
 
-Une Sorcière du Troisième Degré ne possède pas non plus une dignité humaine supérieure à celle d'une Sorcière du Premier Degré.
+Une Sorcière de la fonction sacerdotale ne possède pas non plus une dignité humaine supérieure à celle d'une Sorcière de la Sorcière.
 
 Les degrés d'initiation distinguent le développement religieux, la formation et la responsabilité.
 
@@ -384,9 +384,9 @@ Un élève peut poser des questions sur un rite.
 
 Un Néophyte peut poser des questions sur le sens d'une Initiation.
 
-Une Sorcière du Premier Degré peut poser des questions sur l'organisation du coven.
+Une Sorcière de la Sorcière peut poser des questions sur l'organisation du coven.
 
-Une Sorcière du Deuxième Degré peut poser des questions sur les limites de la compétence magique.
+Une Sorcière de l'Approfondissement de la Sorcière peut poser des questions sur les limites de la compétence magique.
 
 Même une Grande Prêtresse ou un Grand Prêtre peut poser des questions à d'autres Sorcières expérimentées.
 
@@ -810,7 +810,7 @@ Ces phases peuvent entraîner différentes responsabilités.
 
 Un élève débutant ne possède pas nécessairement la compétence d'une Grande Prêtresse expérimentée.
 
-Une Sorcière du Premier Degré peut assumer d'autres responsabilités rituelles qu'une Sorcière du Troisième Degré.
+Une Sorcière de la Sorcière peut assumer d'autres responsabilités rituelles qu'une Sorcière de la fonction sacerdotale.
 
 Mais les degrés ne forment pas un ordre de dignité humaine.
 

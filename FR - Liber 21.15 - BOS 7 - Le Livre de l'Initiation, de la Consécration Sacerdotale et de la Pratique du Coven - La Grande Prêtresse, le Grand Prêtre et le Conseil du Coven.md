@@ -24,7 +24,7 @@ Certaines fonctionnent avec une direction fixe.
 
 D'autres répartissent leurs responsabilités entre différents membres.
 
-Au sein de la Wicca Dadhren-Coltha, nous reconnaissons la valeur du Grand Sacerdoce.
+Au sein de la Wicca Dadhren-Coltha, nous reconnaissons la valeur du Fonction sacerdotale du coven.
 
 Mais nous reconnaissons également que la direction religieuse n'est pas identique à une supériorité humaine.
 
@@ -46,19 +46,19 @@ C'est pourquoi le principe central de ce chapitre est le suivant :
 
 Le leadership au sein d'un coven Dadhren-Coltha est une responsabilité volontairement acceptée et clairement délimitée pour l'accompagnement religieux, la pratique rituelle, le Transfert de la Connaissance et l'organisation soigneuse de la communauté. Il n'accorde aucune dignité humaine supérieure, aucun pouvoir illimité et aucun droit de propriété sur la Voie personnelle de la Sorcière.
 
-### 2. La distinction entre le Grand Sacerdoce et le leadership
+### 2. La distinction entre le Fonction sacerdotale du coven et le leadership
 
 Au sein de la Wicca Dadhren-Coltha, une distinction importante doit être faite.
 
-Le Grand Sacerdoce est lié au Troisième Degré.
+Le Fonction sacerdotale du coven est lié à la fonction sacerdotale.
 
 Ce Degré confirme un développement sacerdotal particulier et une responsabilité.
 
-Mais le Troisième Degré n'accorde pas automatiquement la direction d'un coven déterminé.
+Mais le Fonction sacerdotale n'accorde pas automatiquement la direction d'un coven déterminé.
 
 Une Sorcière peut être Grande Prêtresse ou Grand Prêtre sans diriger à ce moment-là un coven.
 
-Inversement, certaines tâches organisationnelles peuvent être exécutées par des Sorcières qui ne possèdent pas le Troisième Degré.
+Inversement, certaines tâches organisationnelles peuvent être exécutées par des Sorcières qui ne possèdent pas le Fonction sacerdotale.
 
 C'est pourquoi nous distinguons :
 
@@ -290,7 +290,7 @@ Le candidat doit pouvoir consentir librement.
 
 Le candidat doit aussi conserver la possibilité de reporter la cérémonie ou de la refuser.
 
-Une Grande Prêtresse ou un Grand Prêtre ne doit pas supposer, sur la seule base de son propre Troisième Degré, que toute compétence d'initiation lui a été automatiquement accordée.
+Une Grande Prêtresse ou un Grand Prêtre ne doit pas supposer, sur la seule base de son propre Fonction sacerdotale, que toute compétence d'initiation lui a été automatiquement accordée.
 
 La compétence doit être claire au sein des accords en vigueur de la tradition.
 
@@ -336,7 +336,7 @@ Cela signifie qu'il ou elle doit assumer la responsabilité de sa propre conduit
 
 Au sein de Colthara, la Connaissance de Soi constitue une base nécessaire de la Sagesse.
 
-Ce principe est particulièrement important pour le Grand Sacerdoce.
+Ce principe est particulièrement important pour le Fonction sacerdotale du coven.
 
 Un dirigeant doit examiner pourquoi il souhaite donner la direction.
 
@@ -514,13 +514,13 @@ Le conseil doit rester suffisamment clair pour pouvoir réellement fonctionner.
 
 ### 24. La représentation des membres
 
-Un Conseil du Coven peut contenir des représentants qui ne possèdent pas le Troisième Degré.
+Un Conseil du Coven peut contenir des représentants qui ne possèdent pas le Fonction sacerdotale.
 
 Cela peut renforcer l'implication des membres.
 
-Une Sorcière du Premier Degré peut posséder de précieux aperçus organisationnels.
+Une Sorcière de la Sorcière peut posséder de précieux aperçus organisationnels.
 
-Une Sorcière-Mage du Deuxième Degré peut être particulièrement expérimentée en formation ou en préparation rituelle.
+Une Sorcière-Mage de l'Approfondissement de la Sorcière peut être particulièrement expérimentée en formation ou en préparation rituelle.
 
 Un membre sans ambition dirigeante peut aussi apporter une contribution importante à la prise de décision.
 
@@ -1228,7 +1228,7 @@ La cérémonie originale suivante peut être utilisée lorsqu'une Grande Prêtre
 
 Il ne constitue pas un nouveau degré d'initiation.
 
-Il ne remplace pas la Troisième Initiation.
+Il ne remplace pas la Fonction sacerdotale du coven.
 
 Il n'accorde aucune compétence automatique pour exécuter des Initiations.
 

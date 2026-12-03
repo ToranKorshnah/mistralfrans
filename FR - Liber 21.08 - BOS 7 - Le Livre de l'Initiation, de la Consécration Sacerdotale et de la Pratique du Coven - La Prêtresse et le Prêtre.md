@@ -166,13 +166,13 @@ Au sein d'un coven, certains membres peuvent posséder plus de pouvoirs rituels 
 
 Une Grande Prêtresse peut par exemple être responsable de la direction d'une Initiation.
 
-Un Prêtre du Premier Degré peut encore avoir besoin d'une formation ultérieure avant d'exécuter certaines actions de manière autonome.
+Un Prêtre de la Sorcière peut encore avoir besoin d'une formation ultérieure avant d'exécuter certaines actions de manière autonome.
 
 Cette distinction concerne la responsabilité rituelle.
 
 Elle ne concerne pas la dignité humaine.
 
-Une Prêtresse du Premier Degré n'est pas inférieure à un Grand Prêtre.
+Une Prêtresse de la Sorcière n'est pas inférieure à un Grand Prêtre.
 
 Une Grande Prêtresse n'est pas plus divine qu'une Sorcière débutante.
 
@@ -767,7 +767,7 @@ Au sein d'un coven, les Prêtresses et les Prêtres peuvent être impliqués dan
 
 Les pouvoirs précis dépendent de la structure des degrés et des accords de la communauté.
 
-Une Prêtresse ou un Prêtre du Premier Degré ne possède pas automatiquement le droit d'initier seul d'autres personnes.
+Une Prêtresse ou un Prêtre de la Sorcière ne possède pas automatiquement le droit d'initier seul d'autres personnes.
 
 Même un degré supérieur doit être lié à une Connaissance, une expérience et une responsabilité suffisantes.
 

@@ -1662,7 +1662,7 @@ Il peut également être accompli par des Sorcières solitaires.
 
 La structure d'initiation existante est préservée.
 
-Le Rite ne confère aucun Premier, Deuxième ou Troisième Degré.
+Le Rite ne confère aucun Premier, Deuxième ou Fonction sacerdotale.
 
 Il ne confère aucune compétence distincte de direction de coven.
 

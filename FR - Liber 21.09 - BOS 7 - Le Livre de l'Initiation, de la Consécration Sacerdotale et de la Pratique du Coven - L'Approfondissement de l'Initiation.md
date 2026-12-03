@@ -4,13 +4,13 @@
 
 # Chapitre 9 — L'Approfondissement de l'Initiation
 
-Sur la Connaissance, la Connaissance de Soi, la responsabilité croissante et la préparation au Deuxième Degré au sein de la Wicca Dadhren-Coltha.
+Sur la Connaissance, la Connaissance de Soi, la responsabilité croissante et la préparation à l'Approfondissement de la Sorcière au sein de la Wicca Dadhren-Coltha.
 
 ## PREMIÈRE PARTIE — L'INITIATION COMME DÉVELOPPEMENT CONTINU
 
-### 1. Introduction — La Première Initiation n'est pas un achèvement
+### 1. Introduction — La Initiation à la Sorcière n'est pas un achèvement
 
-Au sein de la Wicca Dadhren-Coltha, la Première Initiation constitue un événement important dans la vie religieuse de la Sorcière.
+Au sein de la Wicca Dadhren-Coltha, la Initiation à la Sorcière constitue un événement important dans la vie religieuse de la Sorcière.
 
 Au cours de ce rite, elle a confirmé consciemment le lien déjà existant avec la Déesse et le Dieu.
 
@@ -32,7 +32,7 @@ Elle ne lui confère pas une Sagesse parfaite.
 
 Elle ne la rend pas plus divine que d'autres êtres vivants.
 
-La Première Initiation marque un moment conscient au sein d'un développement qui existait déjà avant le rite et se poursuit également après.
+La Initiation à la Sorcière marque un moment conscient au sein d'un développement qui existait déjà avant le rite et se poursuit également après.
 
 Ce principe est directement lié à la cosmologie de la Wicca Dadhren-Coltha.
 
@@ -80,7 +80,7 @@ Il ne dit pas tout sur la Connaissance, la Sagesse ou la valeur humaine d'une pe
 
 Le mot Approfondissement renvoie, au sein de ce chapitre, à l'examen et au développement conscients de possibilités déjà présentes.
 
-La Sorcière du Premier Degré a contracté un engagement religieux.
+La Sorcière de la Sorcière a contracté un engagement religieux.
 
 Elle possède une première place formelle au sein du sacerdoce.
 
@@ -108,9 +108,9 @@ Elle signifie que la Sorcière confronte de manière toujours plus consciente sa
 
 La Wicca Dadhren-Coltha reconnaît le Principe des Voies Libres.
 
-Ce principe reste applicable après la Première Initiation.
+Ce principe reste applicable après la Initiation à la Sorcière.
 
-Une Sorcière du Premier Degré n'est pas obligée de poursuivre une Deuxième Initiation.
+Une Sorcière de la Sorcière n'est pas obligée de poursuivre une Approfondissement de la Sorcière.
 
 Elle peut choisir d'approfondir sa pratique religieuse existante sans recevoir un degré supérieur.
 
@@ -126,7 +126,7 @@ Elle peut aussi décider de ne pas assumer certaines responsabilités sacerdotal
 
 Une telle décision ne la rend pas inférieure.
 
-Le Deuxième Degré ne doit donc pas devenir une destination obligatoire.
+Le Approfondissement de la Sorcière ne doit donc pas devenir une destination obligatoire.
 
 La liberté de continuer à croître comprend aussi la liberté de ne pas recevoir un degré d'initiation supérieur.
 
@@ -158,7 +158,7 @@ Les degrés du sacerdoce doivent donc être distingués des possibilités que le
 
 ### 6. La croissance de la Connaissance religieuse
 
-Une Sorcière du Premier Degré doit posséder suffisamment de Connaissance pour comprendre son Initiation originale.
+Une Sorcière de la Sorcière doit posséder suffisamment de Connaissance pour comprendre son Initiation originale.
 
 Au cours du développement ultérieur, cette Connaissance peut être élargie.
 
@@ -310,7 +310,7 @@ Mais la Volonté ne doit pas être confondue avec le suivi illimité de chaque s
 
 Une Sorcière qui souhaite assumer des responsabilités ultérieures doit apprendre à examiner pourquoi elle fait certains choix.
 
-Pourquoi souhaite-t-elle recevoir une Deuxième Initiation ?
+Pourquoi souhaite-t-elle recevoir une Approfondissement de la Sorcière ?
 
 Cherche-t-elle une Connaissance plus approfondie ?
 
@@ -607,9 +607,9 @@ L'Enrichissement ne constitue pas pour autant un achèvement définitif.
 
 Il représente la croissance continue de la Conscience.
 
-La Deuxième Initiation ne doit donc pas être présentée comme l'atteinte de la huitième sphère de Colthara.
+La Approfondissement de la Sorcière ne doit donc pas être présentée comme l'atteinte de la huitième sphère de Colthara.
 
-Même après une Deuxième ou une Troisième Initiation, l'Enrichissement reste possible.
+Même après une Deuxième ou une Fonction sacerdotale du coven, l'Enrichissement reste possible.
 
 ### 24. Les Huit Ponts entre Dahrena et Colthara
 
@@ -663,7 +663,7 @@ La Voie du Soleil n'est pas exclusivement destinée aux Prêtres.
 
 La Voie ne représente pas non plus une forme inférieure et l'autre une forme supérieure de développement.
 
-Une Sorcière qui se prépare à la Deuxième Initiation peut explorer les deux Voies.
+Une Sorcière qui se prépare à la Approfondissement de la Sorcière peut explorer les deux Voies.
 
 Elle n'a pas besoin de choisir définitivement une seule Voie.
 
@@ -821,7 +821,7 @@ L'Ordre et le Chaos restent complémentaires.
 
 ## SEPTIÈME PARTIE — LA RESPONSABILITÉ DE L'ENSEIGNANT ET DU COVEN
 
-### 35. L'accompagnement de la Sorcière du Premier Degré
+### 35. L'accompagnement de la Sorcière de la Sorcière
 
 Le développement ultérieur d'une Sorcière peut être accompagné par une Prêtresse ou un Prêtre expérimenté.
 
@@ -853,7 +853,7 @@ L'enseignant doit en outre traiter avec soin les informations personnelles.
 
 L'élève ne doit pas être humilié.
 
-L'enseignant ne doit pas non plus utiliser la possibilité d'une Deuxième Initiation pour créer une dépendance personnelle.
+L'enseignant ne doit pas non plus utiliser la possibilité d'une Approfondissement de la Sorcière pour créer une dépendance personnelle.
 
 L'évaluation de l'élève doit porter sur la Connaissance, les compétences et la responsabilité pertinentes.
 
@@ -863,7 +863,7 @@ Non sur une obéissance aveugle.
 
 Le coven porte également la responsabilité du développement ultérieur de ses membres.
 
-Il doit indiquer clairement quelles attentes sont liées au Deuxième Degré.
+Il doit indiquer clairement quelles attentes sont liées à l'Approfondissement de la Sorcière.
 
 Il doit offrir suffisamment de possibilités pour développer la Connaissance et les compétences.
 
@@ -871,7 +871,7 @@ Il doit laisser de la place aux questions.
 
 Il doit aussi empêcher qu'un seul enseignant obtienne un pouvoir illimité sur l'avenir religieux d'un élève.
 
-Lorsqu'un candidat au Deuxième Degré est évalué, la décision doit être soigneuse et motivée.
+Lorsqu'un candidat à l'Approfondissement de la Sorcière est évalué, la décision doit être soigneuse et motivée.
 
 Le candidat doit savoir quelles responsabilités sont liées au degré.
 
@@ -933,9 +933,9 @@ Il ne peut pas le mesurer entièrement.
 
 ## HUITIÈME PARTIE — LE SENS DE LA DEUXIÈME INITIATION
 
-### 40. Le Deuxième Degré comme approfondissement de la responsabilité
+### 40. Le Approfondissement de la Sorcière comme approfondissement de la responsabilité
 
-La Deuxième Initiation sera, au sein de la Wicca Dadhren-Coltha, reliée à l'Approfondissement de la Voie Magique et Sacerdotale.
+La Approfondissement de la Sorcière sera, au sein de la Wicca Dadhren-Coltha, reliée à l'Approfondissement de la Voie Magique et Sacerdotale.
 
 Elle constitue une reconnaissance formelle ultérieure au sein du sacerdoce.
 
@@ -949,13 +949,13 @@ Elles peuvent aussi concerner la Transmission ultérieure de la Connaissance.
 
 Les compétences précises doivent être clairement établies au sein de la tradition et du coven.
 
-Mais le Deuxième Degré ne doit pas être présenté comme une valeur humaine ou divine supérieure.
+Mais le Approfondissement de la Sorcière ne doit pas être présenté comme une valeur humaine ou divine supérieure.
 
-Le Deuxième Degré représente un approfondissement de la responsabilité reconnue, non une élévation au-dessus de la Vie.
+Le Approfondissement de la Sorcière représente un approfondissement de la responsabilité reconnue, non une élévation au-dessus de la Vie.
 
-### 41. Le Deuxième Degré et la pratique magique
+### 41. Le Approfondissement de la Sorcière et la pratique magique
 
-Au sein de la Wicca traditionnelle, le Deuxième Degré peut être lié à un développement magique et sacerdotal ultérieur.
+Au sein de la Wicca traditionnelle, le Approfondissement de la Sorcière peut être lié à un développement magique et sacerdotal ultérieur.
 
 La Wicca Dadhren-Coltha peut conserver cette inspiration historique.
 
@@ -975,9 +975,9 @@ Une prétendue capacité surnaturelle ne doit pas non plus être considérée co
 
 Le développement magique doit rester lié à la Connaissance, à la Connaissance de Soi et à la responsabilité.
 
-### 42. Le Deuxième Degré et le sacerdoce
+### 42. Le Approfondissement de la Sorcière et le sacerdoce
 
-Le Deuxième Degré peut préparer la Sorcière à une plus grande autonomie au sein du sacerdoce.
+Le Approfondissement de la Sorcière peut préparer la Sorcière à une plus grande autonomie au sein du sacerdoce.
 
 Elle peut apprendre à diriger certains rites.
 
@@ -987,7 +987,7 @@ Elle peut contribuer à l'organisation du coven.
 
 Elle peut aussi être impliquée dans la formation de Sorcières débutantes, pour autant que sa propre compétence et les accords du coven le permettent.
 
-Mais le Deuxième Degré ne confère pas automatiquement le Grand Sacerdoce.
+Mais le Approfondissement de la Sorcière ne confère pas automatiquement le Fonction sacerdotale du coven.
 
 Il ne lui donne pas non plus automatiquement le droit d'initier d'autres personnes de manière autonome.
 
@@ -995,9 +995,9 @@ De telles compétences doivent être déterminées séparément.
 
 L'Approfondissement de l'Initiation exige que la responsabilité ne soit pas élargie plus vite que la compétence de la porter avec soin.
 
-### 43. Le consentement libre à la Deuxième Initiation
+### 43. Le consentement libre à la Approfondissement de la Sorcière
 
-Le candidat doit comprendre à l'avance quel sens a la Deuxième Initiation.
+Le candidat doit comprendre à l'avance quel sens a la Approfondissement de la Sorcière.
 
 Il doit savoir quelles responsabilités y sont liées.
 
@@ -1009,7 +1009,7 @@ Aucune Sorcière ne doit être menacée d'une perte de dignité humaine ou de li
 
 Le coven ne doit pas non plus exiger que le candidat révèle des secrets personnels qui ne sont pas pertinents pour la responsabilité rituelle.
 
-La Deuxième Initiation doit reposer sur un consentement libre et conscient.
+La Approfondissement de la Sorcière doit reposer sur un consentement libre et conscient.
 
 C'est une application nécessaire de la Loi de l'Amour et de la Volonté.
 
@@ -1017,9 +1017,9 @@ C'est une application nécessaire de la Loi de l'Amour et de la Volonté.
 
 ### 44. Introduction au Rite de l'Approfondissement
 
-Le rite original suivant est destiné à une Sorcière du Premier Degré qui souhaite examiner consciemment son développement ultérieur.
+Le rite original suivant est destiné à une Sorcière de la Sorcière qui souhaite examiner consciemment son développement ultérieur.
 
-Il ne constitue pas une Deuxième Initiation.
+Il ne constitue pas une Approfondissement de la Sorcière.
 
 Il ne confère pas un degré supérieur.
 
@@ -1039,11 +1039,11 @@ Une bougie peut symboliser la Lumière de la Connaissance.
 
 Les Deux Cercles complets peuvent être formés lorsque le rite a lieu au sein d'un coven, mais ce n'est pas nécessaire pour cette réflexion personnelle.
 
-### 45. Première phase — La reconnaissance de la Première Initiation
+### 45. Première phase — La reconnaissance de la Initiation à la Sorcière
 
 La Sorcière dit :
 
-J'ai reçu ma Première Initiation.
+J'ai reçu ma Initiation à la Sorcière.
 
 J'ai confirmé consciemment mon lien avec la Déesse et le Dieu.
 
@@ -1319,7 +1319,7 @@ Dieu Porteur de Lumière,
 
 je reconnais la Révélation continue des Possibilités.
 
-Ma Première Initiation reste significative.
+Ma Initiation à la Sorcière reste significative.
 
 Mais elle n'a pas achevé mon développement.
 
@@ -1345,13 +1345,13 @@ Mon Approfondissement n'est pas une élévation au-dessus de la Vie, mais une re
 
 Le rite est clôturé.
 
-## Dixième partie — L'Approfondissement comme préparation à la Deuxième Initiation
+## Dixième partie — L'Approfondissement comme préparation à la Approfondissement de la Sorcière
 
 ### 56. Le sens du Rite de l'Approfondissement
 
 Le Rite de l'Approfondissement constitue une confirmation personnelle ou collective du développement ultérieur.
 
-Ce n'est pas une Deuxième Initiation.
+Ce n'est pas une Approfondissement de la Sorcière.
 
 Il ne confère aucune compétence rituelle supplémentaire.
 
@@ -1361,17 +1361,17 @@ La Sorcière peut l'utiliser lorsqu'elle commence une nouvelle période d'étude
 
 Elle peut l'exécuter après une expérience personnelle importante.
 
-Le rite peut aussi avoir un sens lorsqu'elle souhaite examiner ses motivations pour une éventuelle Deuxième Initiation.
+Le rite peut aussi avoir un sens lorsqu'elle souhaite examiner ses motivations pour une éventuelle Approfondissement de la Sorcière.
 
 Sa valeur ne réside pas dans l'obtention d'un nouveau titre.
 
 Elle réside dans la reconnaissance que la Connaissance et la Connaissance de Soi ultérieures restent nécessaires.
 
-### 57. La préparation à la Deuxième Initiation
+### 57. La préparation à la Approfondissement de la Sorcière
 
-Lorsqu'une Sorcière décide d'envisager la Deuxième Initiation, elle doit le faire avec soin.
+Lorsqu'une Sorcière décide d'envisager la Approfondissement de la Sorcière, elle doit le faire avec soin.
 
-Elle doit comprendre quel sens a le Deuxième Degré au sein de la Wicca Dadhren-Coltha.
+Elle doit comprendre quel sens a le Approfondissement de la Sorcière au sein de la Wicca Dadhren-Coltha.
 
 Elle doit savoir quelles responsabilités y sont liées.
 
@@ -1385,33 +1385,33 @@ L'évaluation doit être soigneuse et équitable.
 
 Le candidat conserve le droit de reporter l'Initiation.
 
-Le Deuxième Degré ne doit pas être utilisé comme une récompense pour l'obéissance personnelle à un enseignant.
+Le Approfondissement de la Sorcière ne doit pas être utilisé comme une récompense pour l'obéissance personnelle à un enseignant.
 
 Il doit être une reconnaissance d'une compétence rituelle ultérieure et d'une responsabilité consciemment acceptée.
 
-### 58. Le rapport entre le Premier et le Deuxième Degré
+### 58. Le rapport entre le Premier et le Approfondissement de la Sorcière
 
-Le Premier Degré représente l'engagement religieux conscient et l'acceptation des premières responsabilités sacerdotales.
+Le Sorcière représente l'engagement religieux conscient et l'acceptation des premières responsabilités sacerdotales.
 
-Le Deuxième Degré peut représenter un approfondissement ultérieur de la compétence magique et sacerdotale.
+Le Approfondissement de la Sorcière peut représenter un approfondissement ultérieur de la compétence magique et sacerdotale.
 
 Mais les deux degrés appartiennent à la même tradition religieuse.
 
 Ils ne représentent pas des niveaux différents de dignité humaine.
 
-La Sorcière du Premier Degré reste pleinement partie du Divin.
+La Sorcière de la Sorcière reste pleinement partie du Divin.
 
-La Sorcière du Deuxième Degré ne devient pas plus divine.
+La Sorcière de l'Approfondissement de la Sorcière ne devient pas plus divine.
 
 La différence réside dans la formation reconnue et les responsabilités.
 
 C'est pourquoi le rapport entre les deux degrés doit être porté par un respect mutuel.
 
-### 59. Le Deuxième Degré et la liberté de l'Épanouissement ultérieur
+### 59. Le Approfondissement de la Sorcière et la liberté de l'Épanouissement ultérieur
 
-Même après la Deuxième Initiation, le Principe des Voies Libres reste applicable.
+Même après la Approfondissement de la Sorcière, le Principe des Voies Libres reste applicable.
 
-La Sorcière n'a pas besoin de poursuivre automatiquement le Troisième Degré.
+La Sorcière n'a pas besoin de poursuivre automatiquement le Fonction sacerdotale.
 
 Elle peut choisir d'approfondir ses responsabilités existantes.
 
@@ -1449,7 +1449,7 @@ Il reste ouvert.
 
 ### 61. Réflexion finale — L'Initiation qui continue de croître
 
-La Première Initiation constitue une confirmation solennelle du lien conscient avec la Déesse et le Dieu.
+La Initiation à la Sorcière constitue une confirmation solennelle du lien conscient avec la Déesse et le Dieu.
 
 Mais elle ne constitue pas l'achèvement du développement religieux.
 

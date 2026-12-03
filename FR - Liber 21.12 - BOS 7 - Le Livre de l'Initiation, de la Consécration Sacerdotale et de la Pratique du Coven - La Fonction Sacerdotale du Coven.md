@@ -2,25 +2,25 @@
 
 ## Livre VII — Le Livre de l'Initiation, de la Consécration Sacerdotale et de la Pratique du Coven
 
-# Chapitre 12 — La Troisième Initiation
+# Chapitre 12 — La Fonction sacerdotale du coven
 
 La Consécration en Grande Prêtresse ou Grand Prêtre
 
-Un rite d'initiation original, complet et solennel du Troisième Degré au sein de la Wicca Dadhren-Coltha.
+Un rite d'initiation original, complet et solennel de la fonction sacerdotale au sein de la Wicca Dadhren-Coltha.
 
-## Avant-propos — La Troisième Initiation comme couronnement rituel
+## Avant-propos — La Fonction sacerdotale du coven comme couronnement rituel
 
-La Troisième Initiation constitue le moment le plus solennel au sein du développement sacerdotal formel de la Wicca Dadhren-Coltha.
+La Fonction sacerdotale du coven constitue le moment le plus solennel au sein du développement sacerdotal formel de la Wicca Dadhren-Coltha.
 
 Elle est la Consécration en Grande Prêtresse ou Grand Prêtre.
 
-La Première Initiation a confirmé le lien conscient de la Sorcière avec la Déesse et le Dieu.
+La Initiation à la Sorcière a confirmé le lien conscient de la Sorcière avec la Déesse et le Dieu.
 
-La Deuxième Initiation a reconnu sa responsabilité magique et sacerdotale approfondie.
+La Approfondissement de la Sorcière a reconnu sa responsabilité magique et sacerdotale approfondie.
 
-La Troisième Initiation confirme maintenant sa volonté de porter le Grand Sacerdoce.
+La Fonction sacerdotale du coven confirme maintenant sa volonté de porter le Fonction sacerdotale du coven.
 
-Le sens, les responsabilités, les compétences et les limites du Grand Sacerdoce ont déjà été traités en détail au Chapitre 11.
+Le sens, les responsabilités, les compétences et les limites du Fonction sacerdotale du coven ont déjà été traités en détail au Chapitre 11.
 
 Ce chapitre ne reprend pas cet exposé.
 
@@ -30,21 +30,21 @@ La cérémonie est construite autour de trois mouvements rituels centraux :
 
 Le Souvenir : la candidate reconnaît la Voie qu'elle a déjà parcourue.
 
-Le Transfert : la candidate reçoit les symboles et la responsabilité du Grand Sacerdoce.
+Le Transfert : la candidate reçoit les symboles et la responsabilité du Fonction sacerdotale du coven.
 
-L'Engagement : la candidate prononce le Serment solennel et est consacrée au Troisième Degré.
+L'Engagement : la candidate prononce le Serment solennel et est consacrée à la fonction sacerdotale.
 
 Ces trois mouvements ne forment pas de nouvelles sphères, de nouveaux degrés ou des voies de vie obligatoires. Ils décrivent exclusivement la structure de cette cérémonie.
 
 Le rite utilise la symbolique existante de la Wicca Dadhren-Coltha, sans changer son enseignement fondamental.
 
-La Troisième Initiation est un couronnement d'une formation formelle, mais non une achèvement de l'Épanouissement ou de la Conscientisation personnels.
+La Fonction sacerdotale du coven est un couronnement d'une formation formelle, mais non une achèvement de l'Épanouissement ou de la Conscientisation personnels.
 
 ## PREMIÈRE PARTIE — LA PRÉPARATION DE LA CONSÉCRATION
 
 ### 1. La nature de la cérémonie
 
-La Troisième Initiation est un acte religieux solennel par lequel un officiant dûment compétent consacre une Sorcière du Deuxième Degré au Troisième Degré.
+La Fonction sacerdotale du coven est un acte religieux solennel par lequel un officiant dûment compétent consacre une Sorcière de l'Approfondissement de la Sorcière à la fonction sacerdotale.
 
 La cérémonie doit être discutée à l'avance avec la candidate.
 
@@ -60,15 +60,15 @@ La candidate peut interrompre la cérémonie à tout moment.
 
 L'officiant consacrant et les témoins respectent cette liberté.
 
-La Consécration au Troisième Degré doit être distinguée d'une éventuelle nomination séparée comme dirigeant d'un coven.
+La Consécration à la fonction sacerdotale doit être distinguée d'une éventuelle nomination séparée comme dirigeant d'un coven.
 
 ### 2. Les participants rituels
 
 La cérémonie connaît quatre fonctions possibles.
 
-La Candidate : une Sorcière du Deuxième Degré qui souhaite volontairement recevoir la Consécration au Troisième Degré.
+La Candidate : une Sorcière de l'Approfondissement de la Sorcière qui souhaite volontairement recevoir la Consécration à la fonction sacerdotale.
 
-L'Initiant : une Grande Prêtresse ou un Grand Prêtre qui, selon les accords établis, est compétent pour accomplir la Troisième Initiation.
+L'Initiant : une Grande Prêtresse ou un Grand Prêtre qui, selon les accords établis, est compétent pour accomplir la Fonction sacerdotale du coven.
 
 Les Témoins rituels : des Sorcières initiées qui soutiennent la cérémonie et reconnaissent la Consécration.
 
@@ -115,9 +115,9 @@ Les objets symboliques suivants sont placés sur l'autel.
 | Le Livre des Ombres | La Connaissance, la tradition et le Transfert |
 | Un bâton rituel | La responsabilité et la direction consciente |
 | Un calice d'eau | La Vie et l'Expérience |
-| Un simple cordon ou signe du Troisième Degré | La reconnaissance solennelle du Grand Sacerdoce |
+| Un simple cordon ou signe de la fonction sacerdotale | La reconnaissance solennelle du Fonction sacerdotale du coven |
 
-Le signe du Troisième Degré peut être un cordon, un bandeau, un pendentif ou un autre objet convenu.
+Le signe de la fonction sacerdotale peut être un cordon, un bandeau, un pendentif ou un autre objet convenu.
 
 Ce n'est pas un symbole de supériorité humaine.
 
@@ -129,7 +129,7 @@ Aucun nouveau symbole religieux obligatoire n'est introduit.
 
 Avant la cérémonie, la candidate se retire pendant une courte période pour une réflexion personnelle.
 
-Elle peut repenser à ses expériences depuis la Première et la Deuxième Initiation.
+Elle peut repenser à ses expériences depuis la Première et la Approfondissement de la Sorcière.
 
 Elle est invitée à répondre pour elle-même à trois questions :
 
@@ -167,7 +167,7 @@ Nous reconnaissons l'Épanouissement continu de la Vie.
 
 Nous reconnaissons l'Enrichissement continu de la Conscience.
 
-Aujourd'hui, une Sorcière du Deuxième Degré est appelée à accepter volontairement une nouvelle responsabilité.
+Aujourd'hui, une Sorcière de l'Approfondissement de la Sorcière est appelée à accepter volontairement une nouvelle responsabilité.
 
 Non pour se placer au-dessus des autres.
 
@@ -245,7 +245,7 @@ Qui se tient ici devant le Cercle de la Manifestation Divine ?
 
 La Candidate répond :
 
-Une Sorcière du Deuxième Degré au sein de la Wicca Dadhren-Coltha.
+Une Sorcière de l'Approfondissement de la Sorcière au sein de la Wicca Dadhren-Coltha.
 
 L'Initiant demande :
 
@@ -253,7 +253,7 @@ Que cherchez-Vous ?
 
 La Candidate répond :
 
-La Consécration au Grand Sacerdoce.
+La Consécration au Fonction sacerdotale du coven.
 
 L'Initiant demande :
 
@@ -261,7 +261,7 @@ Pourquoi cherchez-Vous cette Consécration ?
 
 La Candidate répond :
 
-Parce que je suis prête à assumer la responsabilité du Troisième Degré.
+Parce que je suis prête à assumer la responsabilité de la fonction sacerdotale.
 
 Parce que je veux préserver et transmettre la Connaissance de notre tradition.
 
@@ -273,13 +273,13 @@ L'Initiant dit :
 
 Alors nous reconnaîtrons la Voie que Vous avez parcourue.
 
-### 11. Sixième acte rituel — Le souvenir de la Première Initiation
+### 11. Sixième acte rituel — Le souvenir de la Initiation à la Sorcière
 
 L'Initiant prend une petite bougie ou un autre symbole du début de la Voie sacerdotale.
 
 L'Initiant dit :
 
-Vous souvenez-Vous de la signification de Votre Première Initiation ?
+Vous souvenez-Vous de la signification de Votre Initiation à la Sorcière ?
 
 La Candidate répond :
 
@@ -291,7 +291,7 @@ Je me souviens que j'existais déjà au sein du Divin avant d'être initiée.
 
 L'Initiant dit :
 
-La Première Initiation n'a pas créé Votre Voie.
+La Initiation à la Sorcière n'a pas créé Votre Voie.
 
 Elle a rituellement reconnu Votre lien conscient.
 
@@ -299,13 +299,13 @@ Ce lien subsiste.
 
 Le symbole est replacé.
 
-### 12. Septième acte rituel — Le souvenir de la Deuxième Initiation
+### 12. Septième acte rituel — Le souvenir de la Approfondissement de la Sorcière
 
 L'Initiant prend un objet rituel symbolisant la responsabilité magique.
 
 L'Initiant dit :
 
-Vous souvenez-Vous de la signification de Votre Deuxième Initiation ?
+Vous souvenez-Vous de la signification de Votre Approfondissement de la Sorcière ?
 
 La Candidate répond :
 
@@ -319,7 +319,7 @@ Je me souviens que ma Volonté doit rester reliée à l'Amour et à la Compassio
 
 L'Initiant dit :
 
-La Deuxième Initiation a approfondi Votre responsabilité.
+La Approfondissement de la Sorcière a approfondi Votre responsabilité.
 
 Elle n'a pas achevé Votre développement.
 
@@ -331,7 +331,7 @@ L'objet est replacé.
 
 L'Initiant dit :
 
-Vous avez reçu le Premier et le Deuxième Degré.
+Vous avez reçu le Premier et le Approfondissement de la Sorcière.
 
 Aujourd'hui, Vous vous tenez devant une nouvelle Consécration.
 
@@ -347,7 +347,7 @@ Souhaitez-Vous encore recevoir cette Consécration par libre volonté ?
 
 La Candidate répond :
 
-Oui. Par libre volonté, je souhaite recevoir la Troisième Initiation.
+Oui. Par libre volonté, je souhaite recevoir la Fonction sacerdotale du coven.
 
 L'Initiant demande :
 
@@ -377,7 +377,7 @@ Il rappelle le mouvement continu de l'Origine, de la Possibilité, de la Différ
 
 L'Initiant demande :
 
-Que vous apprend Dahrena sur le Grand Sacerdoce ?
+Que vous apprend Dahrena sur le Fonction sacerdotale du coven ?
 
 La Candidate répond :
 
@@ -749,7 +749,7 @@ L'Initiant prend le bâton rituel.
 
 L'Initiant dit :
 
-Ce bâton représente la responsabilité du Grand Sacerdoce.
+Ce bâton représente la responsabilité du Fonction sacerdotale du coven.
 
 Ce n'est pas une arme contre la liberté des autres.
 
@@ -787,9 +787,9 @@ La Candidate tient le bâton pendant un court silence.
 
 Elle le replace ensuite.
 
-### 24. Dix-neuvième acte rituel — Le Transfert du Signe du Troisième Degré
+### 24. Dix-neuvième acte rituel — Le Transfert du Signe de la fonction sacerdotale
 
-L'Initiant prend le cordon, le bandeau ou le signe choisi du Troisième Degré.
+L'Initiant prend le cordon, le bandeau ou le signe choisi de la fonction sacerdotale.
 
 L'Initiant dit :
 
@@ -829,7 +829,7 @@ Et souvenez-Vous que Votre responsabilité n'est jamais achevée.
 
 ## SEPTIÈME PARTIE — LE SERMENT ET LA CONSÉCRATION
 
-### 25. Vingtième acte rituel — Le Serment du Grand Sacerdoce
+### 25. Vingtième acte rituel — Le Serment du Fonction sacerdotale du coven
 
 La Candidate se tient devant l'autel.
 
@@ -849,11 +849,11 @@ Vous avez accepté les Épreuves de la Connaissance, de la Connaissance de Soi e
 
 Vous avez reçu les symboles du Transfert.
 
-Maintenant, nous Vous demandons de prononcer le Serment du Grand Sacerdoce.
+Maintenant, nous Vous demandons de prononcer le Serment du Fonction sacerdotale du coven.
 
 La Candidate dit :
 
-#### Le Serment du Troisième Degré
+#### Le Serment de la fonction sacerdotale
 
 Devant la Déesse éternelle,
 
@@ -893,7 +893,7 @@ Je porterai la responsabilité de mes actes.
 
 Je serai prête à déposer ma fonction lorsque cela sera nécessaire.
 
-Et j'accepterai le Grand Sacerdoce comme un service au sein de la Vie.
+Et j'accepterai le Fonction sacerdotale du coven comme un service au sein de la Vie.
 
 Non comme un droit de domination.
 
@@ -921,7 +921,7 @@ Elle a examiné.
 
 Elle a appris à reconnaître ses propres limites.
 
-Aujourd'hui, elle souhaite accepter la responsabilité du Grand Sacerdoce.
+Aujourd'hui, elle souhaite accepter la responsabilité du Fonction sacerdotale du coven.
 
 Qu'elle n'oublie jamais qu'elle existe déjà au sein de Ta réalité Divine.
 
@@ -961,29 +961,29 @@ Que sa Force reste reliée à la Sagesse.
 
 Et que sa responsabilité soit portée par la Compassion.
 
-### 28. Vingt-troisième acte rituel — La Consécration solennelle au Troisième Degré
+### 28. Vingt-troisième acte rituel — La Consécration solennelle à la fonction sacerdotale
 
 C'est le moment central de la cérémonie.
 
 La Candidate se tient face à l'Initiant.
 
-Le signe du Troisième Degré est visiblement porté ou tenu dans les mains.
+Le signe de la fonction sacerdotale est visiblement porté ou tenu dans les mains.
 
 L'Initiant demande :
 
-Êtes-Vous prête à recevoir le Troisième Degré ?
+Êtes-Vous prête à recevoir le Fonction sacerdotale ?
 
 La Candidate répond :
 
-Oui. Par libre volonté, je suis prête à recevoir le Troisième Degré.
+Oui. Par libre volonté, je suis prête à recevoir le Fonction sacerdotale.
 
 L'Initiant demande :
 
-Êtes-Vous prête à porter le Grand Sacerdoce comme une responsabilité et non comme un droit de domination ?
+Êtes-Vous prête à porter le Fonction sacerdotale du coven comme une responsabilité et non comme un droit de domination ?
 
 La Candidate répond :
 
-Oui. J'accepte le Grand Sacerdoce comme un service volontaire au sein de la Vie.
+Oui. J'accepte le Fonction sacerdotale du coven comme un service volontaire au sein de la Vie.
 
 L'Initiant lève les mains bénissantes au-dessus de l'autel.
 
@@ -1021,9 +1021,9 @@ Un court silence s'ensuit.
 
 L'Initiant dit ensuite :
 
-Par le pouvoir qui m'est confié au sein de la Wicca Dadhren-Coltha pour ce rite, je Te consacre par la présente au Troisième Degré.
+Par le pouvoir qui m'est confié au sein de la Wicca Dadhren-Coltha pour ce rite, je Te consacre par la présente à la fonction sacerdotale.
 
-Tu es désormais Grande Prêtresse ou Grand Prêtre du Troisième Degré au sein de la Wicca Dadhren-Coltha.
+Tu es désormais Grande Prêtresse ou Grand Prêtre de la fonction sacerdotale au sein de la Wicca Dadhren-Coltha.
 
 Ne reçois pas cette Consécration comme une couronne de pouvoir.
 
@@ -1035,7 +1035,7 @@ Porte la Force avec la Compassion.
 
 Porte Ta Volonté avec l'Amour.
 
-Et porte le Grand Sacerdoce avec la Sagesse.
+Et porte le Fonction sacerdotale du coven avec la Sagesse.
 
 Protège la liberté des Sorcières.
 
@@ -1049,15 +1049,15 @@ L'Initiant laisse suivre un silence solennel.
 
 Il ou elle dit ensuite :
 
-La Troisième Initiation est accomplie.
+La Fonction sacerdotale du coven est accomplie.
 
-Le Grand Sacerdoce est reconnu.
+Le Fonction sacerdotale du coven est reconnu.
 
 ### 29. Vingt-quatrième acte rituel — La réponse de la Grande Prêtresse ou du Grand Prêtre
 
 La nouvellement consacrée dit :
 
-Je reçois le Troisième Degré de la Wicca Dadhren-Coltha.
+Je reçois le Fonction sacerdotale de la Wicca Dadhren-Coltha.
 
 Je reconnais la responsabilité qui l'accompagne.
 
@@ -1077,7 +1077,7 @@ Je continuerai à chercher la Juste Proportion.
 
 Et je continuerai à suivre ma Voie personnelle au sein du Divin.
 
-Car ma Troisième Initiation n'est pas un achèvement.
+Car ma Fonction sacerdotale du coven n'est pas un achèvement.
 
 C'est une nouvelle responsabilité au sein d'un Épanouissement continu.
 
@@ -1089,9 +1089,9 @@ L'Initiant s'adresse aux Sorcières présentes.
 
 Sorcières de la Wicca Dadhren-Coltha,
 
-la Troisième Initiation est accomplie.
+la Fonction sacerdotale du coven est accomplie.
 
-Une Sorcière du Deuxième Degré a reçu la Consécration au Grand Sacerdoce.
+Une Sorcière de l'Approfondissement de la Sorcière a reçu la Consécration au Fonction sacerdotale du coven.
 
 Sa Connaissance a été reconnue.
 
@@ -1099,15 +1099,15 @@ Son Expérience a été reconnue.
 
 Sa volonté de Connaissance de Soi a été reconnue.
 
-Et elle a volontairement accepté la responsabilité du Troisième Degré.
+Et elle a volontairement accepté la responsabilité de la fonction sacerdotale.
 
 L'Initiant demande :
 
-La reconnaissons-nous comme Grande Prêtresse ou Grand Prêtre du Troisième Degré au sein de notre tradition ?
+La reconnaissons-nous comme Grande Prêtresse ou Grand Prêtre de la fonction sacerdotale au sein de notre tradition ?
 
 Les Sorcières présentes répondent :
 
-Nous reconnaissons son Troisième Degré et la responsabilité du Grand Sacerdoce qu'elle porte.
+Nous reconnaissons son Fonction sacerdotale et la responsabilité du Fonction sacerdotale du coven qu'elle porte.
 
 L'Initiant dit :
 
@@ -1159,15 +1159,15 @@ L'Initiant dit ensuite :
 
 Les Huit Valeurs Fondamentales sont reconnues.
 
-Qu'elles accompagnent le Grand Sacerdoce.
+Qu'elles accompagnent le Fonction sacerdotale du coven.
 
 ### 32. Vingt-septième acte rituel — La Loi de l'Amour et de la Volonté
 
 L'Initiant dit :
 
-Le Troisième Degré a été reçu.
+Le Fonction sacerdotale a été reçu.
 
-Le Grand Sacerdoce est reconnu.
+Le Fonction sacerdotale du coven est reconnu.
 
 Mais aucun degré ne se situe au-dessus de la Loi de l'Amour et de la Volonté.
 
@@ -1241,7 +1241,7 @@ Les Huit Valeurs Fondamentales restent reconnues.
 
 La Consécration est accomplie.
 
-Et la responsabilité du Grand Sacerdoce subsiste en dehors de cet espace rituel.
+Et la responsabilité du Fonction sacerdotale du coven subsiste en dehors de cet espace rituel.
 
 ### 36. Trente-et-unième acte rituel — L'ouverture de Dadhara
 
@@ -1273,7 +1273,7 @@ La Juste Proportion reste notre responsabilité.
 
 La Loi de l'Amour et de la Volonté reste notre fondement philosophique.
 
-La Troisième Initiation est achevée.
+La Fonction sacerdotale du coven est achevée.
 
 Mais l'Épanouissement et la Conscientisation continuent.
 
@@ -1283,7 +1283,7 @@ Anemara est ouvert selon le texte rituel existant.
 
 L'Initiant s'adresse à la nouvellement consacrée.
 
-Grande Prêtresse ou Grand Prêtre du Troisième Degré,
+Grande Prêtresse ou Grand Prêtre de la fonction sacerdotale,
 
 Tu as accepté une responsabilité particulière.
 
@@ -1313,7 +1313,7 @@ Je porterai cette responsabilité au mieux de mes capacités.
 
 L'Initiant dit :
 
-Le Rite de la Troisième Initiation au sein de la Wicca Dadhren-Coltha est clos.
+Le Rite de la Fonction sacerdotale du coven au sein de la Wicca Dadhren-Coltha est clos.
 
 ## DIXIÈME PARTIE — LA DÉCLARATION SOLENNELLE DU TROISIÈME DEGRÉ
 
@@ -1321,11 +1321,11 @@ Le Rite de la Troisième Initiation au sein de la Wicca Dadhren-Coltha est clos.
 
 La déclaration suivante peut être prononcée par la nouvellement consacrée après la cérémonie ou lors d'une réflexion personnelle ultérieure.
 
-#### La Déclaration du Grand Sacerdoce
+#### La Déclaration du Fonction sacerdotale du coven
 
-Je suis une Sorcière du Troisième Degré.
+Je suis une Sorcière de la fonction sacerdotale.
 
-J'ai reçu la Consécration au Grand Sacerdoce.
+J'ai reçu la Consécration au Fonction sacerdotale du coven.
 
 Mais je ne suis pas devenue un être supérieur.
 
@@ -1373,7 +1373,7 @@ Je reconnaîtrai mes erreurs.
 
 J'utiliserai mes compétences rituelles avec soin.
 
-Je n'utiliserai pas mon Grand Sacerdoce pour dominer les autres.
+Je n'utiliserai pas mon Fonction sacerdotale du coven pour dominer les autres.
 
 Je respecterai la liberté personnelle des autres.
 
@@ -1389,17 +1389,17 @@ Je reconnaîtrai la Sagesse comme Guide.
 
 Et la Compassion comme Cœur.
 
-Car ma Troisième Initiation ne m'a pas placée au-dessus de la Vie.
+Car ma Fonction sacerdotale du coven ne m'a pas placée au-dessus de la Vie.
 
 Elle m'a donné une responsabilité particulière au sein du Divin.
 
 ### 40. Le sens de la Consécration accomplie
 
-Avec la Troisième Initiation, la Consécration sacerdotale formelle au sein des trois degrés de la Wicca Dadhren-Coltha est achevée.
+Avec la Fonction sacerdotale du coven, la Consécration sacerdotale formelle au sein des trois degrés de la Wicca Dadhren-Coltha est achevée.
 
 Mais le développement religieux de la Sorcière se poursuit.
 
-Le Troisième Degré ne constitue pas une fin à l'Épanouissement.
+Le Fonction sacerdotale ne constitue pas une fin à l'Épanouissement.
 
 Il ne constitue pas une fin à la Conscientisation.
 
@@ -1417,7 +1417,7 @@ Et sa responsabilité reste reliée aux Huit Valeurs Fondamentales.
 
 C'est pourquoi le rite se termine par la formulation suivante :
 
-La Troisième Initiation au sein de la Wicca Dadhren-Coltha est la Consécration solennelle au Grand Sacerdoce. Elle confirme le Transfert de la Connaissance, la reconnaissance de la compétence rituelle et l'acceptation volontaire de la responsabilité. Elle n'accorde aucune valeur humaine supérieure ni aucun pouvoir illimité, mais relie durablement le Grand Sacerdoce à la Connaissance, à la Connaissance de Soi, à la Sagesse, à l'Amour, à la Compassion et à la protection des Voies Libres.
+La Fonction sacerdotale du coven au sein de la Wicca Dadhren-Coltha est la Consécration solennelle au Fonction sacerdotale du coven. Elle confirme le Transfert de la Connaissance, la reconnaissance de la compétence rituelle et l'acceptation volontaire de la responsabilité. Elle n'accorde aucune valeur humaine supérieure ni aucun pouvoir illimité, mais relie durablement le Fonction sacerdotale du coven à la Connaissance, à la Connaissance de Soi, à la Sagesse, à l'Amour, à la Compassion et à la protection des Voies Libres.
 
 ### Droits d'auteur et mention de droit d'auteur
 
@@ -1427,4 +1427,4 @@ Ce texte fait partie du Livre des Ombres de la Wicca Dadhren-Coltha, développé
 
 Les textes originaux sont protégés par le droit d'auteur. Reproduction, diffusion ou adaptation par des tiers n'est autorisée qu'avec la permission du titulaire des droits, sauf exceptions légales.
 
-Le Chapitre 12 a été retravaillé en un chapitre essentiellement rituel. Le traitement théorique du Grand Sacerdoce reste au chapitre 11 ; le chapitre 12 contient la préparation, 33 actes rituels successifs, la Consécration elle-même et la déclaration finale solennelle.
+Le Chapitre 12 a été retravaillé en un chapitre essentiellement rituel. Le traitement théorique du Fonction sacerdotale du coven reste au chapitre 11 ; le chapitre 12 contient la préparation, 33 actes rituels successifs, la Consécration elle-même et la déclaration finale solennelle.

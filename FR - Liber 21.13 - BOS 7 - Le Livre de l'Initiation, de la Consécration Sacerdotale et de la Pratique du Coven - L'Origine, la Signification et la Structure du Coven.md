@@ -620,11 +620,11 @@ Elle ne doit pas non plus être utilisée pour créer une dépendance personnell
 
 La formation proprement dite et les conditions de l'Initiation ont déjà été traitées dans les chapitres précédents du Livre VII.
 
-### 27. La Sorcière du Premier Degré
+### 27. La Sorcière de la Sorcière
 
-Le Premier Degré confirme le lien conscient avec la Déesse et le Dieu au sein de la Wicca Dadhren-Coltha.
+Le Sorcière confirme le lien conscient avec la Déesse et le Dieu au sein de la Wicca Dadhren-Coltha.
 
-La Sorcière du Premier Degré a accepté ses premières responsabilités sacerdotales.
+La Sorcière de la Sorcière a accepté ses premières responsabilités sacerdotales.
 
 Elle peut participer à la pratique rituelle conformément à sa compétence et aux accords pris.
 
@@ -634,17 +634,17 @@ Elle peut continuer à développer sa Connaissance.
 
 Elle peut soutenir d'autres membres.
 
-Mais le Premier Degré n'accorde pas automatiquement la compétence pour diriger tous les rites ou exécuter seule des Initiations.
+Mais le Sorcière n'accorde pas automatiquement la compétence pour diriger tous les rites ou exécuter seule des Initiations.
 
 Les responsabilités précises doivent être discutées clairement.
 
-Le Premier Degré est en outre une position religieuse à part entière.
+Le Sorcière est en outre une position religieuse à part entière.
 
 La Sorcière n'a pas besoin de poursuivre un degré supérieur.
 
-### 28. La Sorcière-Mage du Deuxième Degré
+### 28. La Sorcière-Mage de l'Approfondissement de la Sorcière
 
-Le Deuxième Degré confirme un Approfondissement ultérieur de la Voie Magique et Sacerdotale.
+Le Approfondissement de la Sorcière confirme un Approfondissement ultérieur de la Voie Magique et Sacerdotale.
 
 La Sorcière-Mage peut apporter une contribution importante au coven.
 
@@ -656,7 +656,7 @@ Elle peut assumer certaines responsabilités organisationnelles.
 
 Elle peut soutenir la Grande Prêtresse et le Grand Prêtre.
 
-Mais le Deuxième Degré n'accorde pas automatiquement le Grand Sacerdoce.
+Mais le Approfondissement de la Sorcière n'accorde pas automatiquement le Fonction sacerdotale du coven.
 
 Il n'accorde pas non plus sans plus la compétence pour exécuter seule chaque Initiation.
 
@@ -664,7 +664,7 @@ Les responsabilités doivent correspondre à la compétence reconnue et aux acco
 
 ### 29. La Grande Prêtresse et le Grand Prêtre
 
-Le Troisième Degré confirme la Consécration au Grand Sacerdoce.
+Le Fonction sacerdotale confirme la Consécration au Fonction sacerdotale du coven.
 
 Le sens de cette Consécration a été traité dans les chapitres 11 et 12.
 
@@ -680,11 +680,11 @@ Ils peuvent contribuer au Transfert de la Connaissance.
 
 Ils peuvent aussi être impliqués dans la fondation de nouveaux covens.
 
-Mais le Troisième Degré n'accorde pas automatiquement la direction d'une communauté existante.
+Mais le Fonction sacerdotale n'accorde pas automatiquement la direction d'une communauté existante.
 
 Une fonction dirigeante doit être confiée séparément.
 
-Le coven peut compter plusieurs Sorcières du Troisième Degré.
+Le coven peut compter plusieurs Sorcières de la fonction sacerdotale.
 
 Tous n'ont pas besoin d'exercer en même temps une fonction organisationnelle.
 
@@ -774,7 +774,7 @@ Un coven peut connaître différents degrés et fonctions.
 
 Mais ces différences ne doivent pas être confondues avec des différences de dignité humaine.
 
-Une Grande Prêtresse ne possède pas plus de dignité humaine qu'une Sorcière du Premier Degré.
+Une Grande Prêtresse ne possède pas plus de dignité humaine qu'une Sorcière de la Sorcière.
 
 Une Sorcière-Mage ne se tient pas plus près de la Déesse qu'une Sorcière débutante.
 

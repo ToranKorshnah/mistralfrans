@@ -60,7 +60,7 @@ Gerald Gardner développa une pratique religieuse dans laquelle des Sorcières i
 
 Au sein de la Wicca gardnerienne, différents degrés d'Initiation étaient utilisés.
 
-Le Premier Degré était lié à l'adhésion au sacerdoce initiatique.
+Le Sorcière était lié à l'adhésion au sacerdoce initiatique.
 
 Des degrés supérieurs pouvaient englober d'autres pouvoirs et responsabilités rituels.
 
@@ -753,7 +753,7 @@ C'est pourquoi le droit doit aussi exister de déposer certaines tâches.
 
 ### 31. Le Rite de la Responsabilité Sacerdotale
 
-Ce rite original peut être exécuté par une Prêtresse ou un Prêtre du Premier Degré.
+Ce rite original peut être exécuté par une Prêtresse ou un Prêtre de la Sorcière.
 
 Il ne constitue pas une nouvelle Initiation.
 
@@ -971,9 +971,9 @@ Il réside dans la reconnaissance consciente que le sacerdoce exige une Connaiss
 
 ### 33. Le sacerdoce comme développement continu
 
-Le sacerdoce n'est pas achevé par la Première Initiation.
+Le sacerdoce n'est pas achevé par la Initiation à la Sorcière.
 
-Le Deuxième et le Troisième Degré ne peuvent pas non plus garantir une Sagesse parfaite.
+Le Deuxième et le Fonction sacerdotale ne peuvent pas non plus garantir une Sagesse parfaite.
 
 La Prêtresse et le Prêtre restent des parties de la Conscience Universelle de la Déesse.
 

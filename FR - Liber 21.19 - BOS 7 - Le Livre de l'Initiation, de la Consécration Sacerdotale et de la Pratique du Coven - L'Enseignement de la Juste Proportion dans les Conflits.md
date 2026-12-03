@@ -614,7 +614,7 @@ Un degré d'initiation peut être lié à une responsabilité religieuse.
 
 Mais il ne doit pas être utilisé pour extorquer l'obéissance personnelle.
 
-Une Grande Prêtresse ne peut pas revendiquer un pouvoir illimité parce qu'elle possède le Troisième Degré.
+Une Grande Prêtresse ne peut pas revendiquer un pouvoir illimité parce qu'elle possède le Fonction sacerdotale.
 
 Un Grand Prêtre ne peut pas obliger un élève à effectuer des services personnels qui n'ont rien à voir avec sa formation.
 

@@ -2,15 +2,15 @@
 
 ## Livre VII — Le Livre de l'Initiation, de la Consécration Sacerdotale et de la Pratique du Coven
 
-# Chapitre 11 — Le Grand Sacerdoce
+# Chapitre 11 — Le Fonction sacerdotale du coven
 
 Sur le Leadership, la Sagesse, la Compassion, les limites de l'autorité religieuse et la responsabilité de la continuité de la Wicca Dadhren-Coltha.
 
 ## PREMIÈRE PARTIE — LE SENS DU GRAND SACERDOCE
 
-### 1. Introduction — Le Grand Sacerdoce comme service
+### 1. Introduction — Le Fonction sacerdotale du coven comme service
 
-Au sein de la Wicca Dadhren-Coltha, le Grand Sacerdoce constitue une responsabilité particulière.
+Au sein de la Wicca Dadhren-Coltha, le Fonction sacerdotale du coven constitue une responsabilité particulière.
 
 La Grande Prêtresse et le Grand Prêtre peuvent être chargés de la direction des rites, de l'accompagnement des Sorcières, de l'organisation du coven et du Transfert de la tradition religieuse.
 
@@ -18,7 +18,7 @@ Ils peuvent occuper une place importante au sein de la communauté.
 
 Mais cette place ne doit pas être confondue avec une valeur humaine supérieure.
 
-Le Grand Sacerdoce ne rend personne plus divin.
+Le Fonction sacerdotale du coven ne rend personne plus divin.
 
 Il ne confère aucune Sagesse parfaite.
 
@@ -42,37 +42,37 @@ Leur position particulière repose donc non sur un degré supérieur de divinit�
 
 Le principe central de ce chapitre est le suivant :
 
-Le Grand Sacerdoce au sein de la Wicca Dadhren-Coltha n'est pas un droit de régner sur les autres, mais une responsabilité de servir la Vie, la liberté religieuse, le Transfert de la Connaissance et la coopération équitable au sein de la communauté.
+Le Fonction sacerdotale du coven au sein de la Wicca Dadhren-Coltha n'est pas un droit de régner sur les autres, mais une responsabilité de servir la Vie, la liberté religieuse, le Transfert de la Connaissance et la coopération équitable au sein de la communauté.
 
-### 2. La place du Grand Sacerdoce au sein des trois degrés
+### 2. La place du Fonction sacerdotale du coven au sein des trois degrés
 
 Au sein de la Wicca Dadhren-Coltha, trois degrés sacerdotaux peuvent être distingués.
 
-Le Premier Degré confirme le lien conscient avec la Déesse et le Dieu et l'acceptation des premières responsabilités sacerdotales.
+Le Sorcière confirme le lien conscient avec la Déesse et le Dieu et l'acceptation des premières responsabilités sacerdotales.
 
-Le Deuxième Degré confirme l'Approfondissement de la Voie Magique et Sacerdotale.
+Le Approfondissement de la Sorcière confirme l'Approfondissement de la Voie Magique et Sacerdotale.
 
-Le Troisième Degré constitue la consécration rituelle liée au Grand Sacerdoce.
+Le Fonction sacerdotale constitue la consécration rituelle liée au Fonction sacerdotale du coven.
 
 Ces degrés ont un sens religieux et organisationnel.
 
 Ils ne forment pas un ordre de dignité humaine.
 
-Une Sorcière du Premier Degré peut disposer d'une Connaissance de Soi approfondie.
+Une Sorcière de la Sorcière peut disposer d'une Connaissance de Soi approfondie.
 
-Une Sorcière du Deuxième Degré peut être particulièrement compétente dans certains arts magiques.
+Une Sorcière de l'Approfondissement de la Sorcière peut être particulièrement compétente dans certains arts magiques.
 
 Une Sorcière solitaire peut posséder une Connaissance et une Sagesse religieuses considérables sans jamais avoir reçu de degré formel de coven.
 
-Le Troisième Degré ne signifie donc pas que toutes les autres Sorcières seraient moins développées.
+Le Fonction sacerdotale ne signifie donc pas que toutes les autres Sorcières seraient moins développées.
 
 Il confirme qu'une personne a été préparée, au sein de la tradition, à certaines responsabilités exigeant une Connaissance, une Connaissance de Soi, une expérience et une fiabilité particulières.
 
-### 3. La distinction entre le Troisième Degré et une fonction dirigeante
+### 3. La distinction entre le Fonction sacerdotale et une fonction dirigeante
 
-Une distinction importante doit être faite entre la réception du Troisième Degré et l'exercice effectif d'une fonction dirigeante.
+Une distinction importante doit être faite entre la réception de la fonction sacerdotale et l'exercice effectif d'une fonction dirigeante.
 
-Le Troisième Degré est une reconnaissance rituelle de la formation, de la compétence et de la responsabilité.
+Le Fonction sacerdotale est une reconnaissance rituelle de la formation, de la compétence et de la responsabilité.
 
 La direction d'un coven est une fonction organisationnelle concrète.
 
@@ -80,21 +80,21 @@ Ces deux choses peuvent coïncider.
 
 Mais elles ne sont pas nécessairement identiques.
 
-Une Grande Prêtresse peut posséder le Troisième Degré sans diriger à ce moment-là un coven.
+Une Grande Prêtresse peut posséder le Fonction sacerdotale sans diriger à ce moment-là un coven.
 
 Un Grand Prêtre peut renoncer temporairement à ses tâches dirigeantes sans que son Initiation historique en soit rendue caduque.
 
-Un coven peut également compter plusieurs Sorcières du Troisième Degré.
+Un coven peut également compter plusieurs Sorcières de la fonction sacerdotale.
 
 La possession d'un degré ne donne donc pas automatiquement un droit illimité à une position dirigeante.
 
 Une fonction dirigeante exige un mandat clair, l'acceptation par la communauté concernée et des accords sur les compétences.
 
-Le Troisième Degré reconnaît un développement sacerdotal ; le leadership d'un coven est une responsabilité distincte.
+Le Fonction sacerdotale reconnaît un développement sacerdotal ; le leadership d'un coven est une responsabilité distincte.
 
-### 4. La signification historique du Grand Sacerdoce
+### 4. La signification historique du Fonction sacerdotale du coven
 
-Au sein du développement de la Wicca moderne, le Grand Sacerdoce a occupé une place importante.
+Au sein du développement de la Wicca moderne, le Fonction sacerdotale du coven a occupé une place importante.
 
 Dans différentes lignées traditionnelles gardneriennes et alexandrines, la Grande Prêtresse et le Grand Prêtre sont impliqués dans la direction des rites, la formation de nouveaux membres et la continuation de la tradition d'initiation.
 
@@ -108,25 +108,25 @@ D'autres mettent davantage l'accent sur la coopération ou sur la compétence pe
 
 La Wicca Dadhren-Coltha reconnaît cet arrière-plan historique.
 
-Mais elle développe sa propre conception du Grand Sacerdoce.
+Mais elle développe sa propre conception du Fonction sacerdotale du coven.
 
 Cette conception est déterminée par sa propre cosmologie, ses Huit Valeurs Fondamentales, son Enseignement de la Juste Proportion et son Principe des Voies Libres.
 
-Le Grand Sacerdoce n'est donc pas exclusivement une fonction historique héritée.
+Le Fonction sacerdotale du coven n'est donc pas exclusivement une fonction historique héritée.
 
 Il est repensé à partir des fondements philosophiques de la Wicca Dadhren-Coltha.
 
-### 5. Le Grand Sacerdoce et la Conscience Universelle
+### 5. Le Fonction sacerdotale du coven et la Conscience Universelle
 
 La Déesse est éternelle au sein de la Wicca Dadhren-Coltha.
 
 Sa Conscience Universelle croît constamment grâce aux Expériences des êtres vivants.
 
-Cela a une signification importante pour le Grand Sacerdoce.
+Cela a une signification importante pour le Fonction sacerdotale du coven.
 
 Lorsque même la Conscience Universelle de la Déesse est constamment enrichie, aucune Grande Prêtresse ou Grand Prêtre humain ne peut prétendre que sa Connaissance est définitivement achevée.
 
-Le Grand Sacerdoce doit donc rester lié à la volonté d'apprendre.
+Le Fonction sacerdotale du coven doit donc rester lié à la volonté d'apprendre.
 
 La Grande Prêtresse continue à faire de nouvelles Expériences.
 
@@ -140,7 +140,7 @@ Tous deux peuvent apprendre d'autres Sorcières.
 
 L'Enrichissement continu de la Conscience Universelle constitue ainsi un rappel cosmologique de la nécessité de l'humilité.
 
-### 6. Le Grand Sacerdoce et le Dieu Porteur de Lumière
+### 6. Le Fonction sacerdotale du coven et le Dieu Porteur de Lumière
 
 Le Dieu est reconnu au sein de la Wicca Dadhren-Coltha comme le Porteur de Lumière.
 
@@ -148,7 +148,7 @@ Son nom archétypal Lucifer renvoie ici au Porteur de la Lumière et au Révéla
 
 Il représente entre autres la possibilité de découvrir de nouvelles Connaissances.
 
-Ce principe a une signification particulière pour le Grand Sacerdoce.
+Ce principe a une signification particulière pour le Fonction sacerdotale du coven.
 
 Une Grande Prêtresse ou un Grand Prêtre ne doit pas interdire de poser des questions parce que ces questions mettent l'autorité existante en question.
 
@@ -160,7 +160,7 @@ Mais il ne doit pas imposer sans plus ses interprétations personnelles comme de
 
 Le Dieu Porteur de Lumière rappelle que de nouvelles Connaissances peuvent aussi changer des aperçus existants.
 
-C'est pourquoi le Grand Sacerdoce doit rester ouvert à une Révélation ultérieure au sens de découverte continue, non à un livre saint obligatoire à accepter.
+C'est pourquoi le Fonction sacerdotale du coven doit rester ouvert à une Révélation ultérieure au sens de découverte continue, non à un livre saint obligatoire à accepter.
 
 ## DEUXIÈME PARTIE — LA GRANDE PRÊTRESSE ET LE GRAND PRÊTRE
 
@@ -218,7 +218,7 @@ Le leadership complémentaire signifie donc que différentes qualités peuvent s
 
 Cela ne signifie pas que les gens sont limités à des rôles inchangeables.
 
-### 9. Le Grand Sacerdoce sans dualité obligatoire
+### 9. Le Fonction sacerdotale du coven sans dualité obligatoire
 
 Un coven n'a pas nécessairement besoin d'être dirigé par exactement une Grande Prêtresse et un Grand Prêtre.
 
@@ -226,7 +226,7 @@ La Wicca Dadhren-Coltha reconnaît que les communautés connaissent différentes
 
 Un coven peut être temporairement dirigé par un seul officiant rituel compétent.
 
-Il peut compter plusieurs Sorcières du Troisième Degré.
+Il peut compter plusieurs Sorcières de la fonction sacerdotale.
 
 Il peut répartir certaines responsabilités au sein d'un conseil du coven.
 
@@ -308,7 +308,7 @@ Ils doivent assumer conjointement la responsabilité des décisions importantes.
 
 Ils doivent aussi reconnaître que l'un des deux peut posséder plus de Connaissance sur certains sujets.
 
-Le Grand Sacerdoce ne doit pas devenir une scène de rivalité personnelle.
+Le Fonction sacerdotale du coven ne doit pas devenir une scène de rivalité personnelle.
 
 Il ne doit pas non plus être utilisé pour préserver une harmonie apparente dans laquelle les problèmes ne peuvent pas être discutés.
 
@@ -322,7 +322,7 @@ C'est pourquoi la liberté, la Sagesse, l'Amour et la responsabilité doivent co
 
 La Polarité constitue l'une des Huit Valeurs Fondamentales.
 
-Au sein du Grand Sacerdoce, elle rappelle que les gens possèdent différentes qualités.
+Au sein du Fonction sacerdotale du coven, elle rappelle que les gens possèdent différentes qualités.
 
 Une Grande Prêtresse peut être particulièrement habile dans le langage rituel.
 
@@ -342,7 +342,7 @@ Non l'élévation d'une personne au-dessus de tous les autres.
 
 ### 14. Équilibre — La recherche continue de la Juste Proportion
 
-L'Équilibre est particulièrement important pour le Grand Sacerdoce.
+L'Équilibre est particulièrement important pour le Fonction sacerdotale du coven.
 
 Un coven a besoin de liberté.
 
@@ -370,7 +370,7 @@ Et ils doivent chercher la Juste Proportion entre la liberté individuelle et la
 
 L'Amour constitue une Valeur Fondamentale centrale.
 
-Au sein du Grand Sacerdoce, cela ne signifie pas qu'un dirigeant doit toujours satisfaire tout le monde.
+Au sein du Fonction sacerdotale du coven, cela ne signifie pas qu'un dirigeant doit toujours satisfaire tout le monde.
 
 L'Amour peut exiger de la compréhension.
 
@@ -410,13 +410,13 @@ Un Grand Prêtre ne possède, par son Initiation, aucune compétence médicale p
 
 Lorsque une aide professionnelle est nécessaire, l'accompagnement religieux ne doit pas remplacer cette aide.
 
-Le Grand Sacerdoce peut offrir un soutien spirituel.
+Le Fonction sacerdotale du coven peut offrir un soutien spirituel.
 
 Il ne doit faire aucune affirmation de guérison non prouvée.
 
 ### 17. Connaissance — La responsabilité de l'enseignant
 
-La Connaissance constitue un fondement nécessaire du Grand Sacerdoce.
+La Connaissance constitue un fondement nécessaire du Fonction sacerdotale du coven.
 
 La Grande Prêtresse et le Grand Prêtre doivent connaître à fond leur propre tradition.
 
@@ -432,7 +432,7 @@ Ils doivent aussi posséder suffisamment de Connaissance historique pour disting
 
 Mais la Connaissance n'est jamais définitivement achevée.
 
-C'est pourquoi le Grand Sacerdoce doit laisser de la place aux questions, à la recherche et à la correction.
+C'est pourquoi le Fonction sacerdotale du coven doit laisser de la place aux questions, à la recherche et à la correction.
 
 ### 18. Sagesse — La nécessité de la Connaissance de Soi
 
@@ -440,7 +440,7 @@ L'Enseignement de la Sagesse Connaissante de Soi est :
 
 La Sagesse ne peut exister que lorsqu'il y a aussi la Connaissance de Soi.
 
-Cet énoncé est d'une importance fondamentale pour le Grand Sacerdoce.
+Cet énoncé est d'une importance fondamentale pour le Fonction sacerdotale du coven.
 
 Un dirigeant peut posséder beaucoup de Connaissance.
 
@@ -456,13 +456,13 @@ Tous deux doivent pouvoir reconnaître leurs erreurs.
 
 Et tous deux doivent être prêts à apprendre d'autres Sorcières.
 
-Le Troisième Degré n'est donc pas une preuve de Sagesse parfaite.
+Le Fonction sacerdotale n'est donc pas une preuve de Sagesse parfaite.
 
 Il confirme justement une responsabilité particulière de continuer à développer la Connaissance de Soi.
 
 ### 19. Ordre — La structure sans domination
 
-L'Ordre peut être relié, au sein du Grand Sacerdoce, à l'organisation, à la minutie et à des accords clairs.
+L'Ordre peut être relié, au sein du Fonction sacerdotale du coven, à l'organisation, à la minutie et à des accords clairs.
 
 Un coven doit savoir qui est responsable de certaines tâches.
 
@@ -486,7 +486,7 @@ Elle ne doit pas limiter inutilement la liberté des membres.
 
 Le Chaos constitue également une Valeur Fondamentale.
 
-Au sein du Grand Sacerdoce, il rappelle la possibilité du changement.
+Au sein du Fonction sacerdotale du coven, il rappelle la possibilité du changement.
 
 Un coven peut développer de nouveaux aperçus.
 
@@ -510,7 +510,7 @@ Une communauté saine a besoin à la fois de structure et d'espace pour le déve
 
 ### 21. L'autorité religieuse n'est pas un pouvoir illimité
 
-Le Grand Sacerdoce peut posséder certaines compétences au sein d'un coven.
+Le Fonction sacerdotale du coven peut posséder certaines compétences au sein d'un coven.
 
 Mais ces compétences doivent être clairement délimitées.
 
@@ -592,7 +592,7 @@ La protection des personnes a priorité sur le maintien d'une réputation appare
 
 ### 25. Les limites des actes physiques et sexuels
 
-Le Grand Sacerdoce n'accorde aucun droit particulier sur le corps d'autrui.
+Le Fonction sacerdotale du coven n'accorde aucun droit particulier sur le corps d'autrui.
 
 Aucun degré d'initiation ne donne la permission d'un contact indésirable.
 
@@ -674,7 +674,7 @@ Son énoncé central est :
 
 Une harmonie véritable ne naît pas de la disparition de toutes les différences, mais du fait que la liberté, la sagesse, l'amour et la responsabilité sont mis en une juste proportion les uns par rapport aux autres.
 
-Cet énoncé a une signification particulière pour le Grand Sacerdoce.
+Cet énoncé a une signification particulière pour le Fonction sacerdotale du coven.
 
 Un coven est constitué de personnes ayant différentes expériences, convictions et compétences.
 
@@ -684,7 +684,7 @@ Elles peuvent avoir différentes attentes quant à leur formation.
 
 Elles peuvent avoir une autre conception de l'organisation de la communauté.
 
-Le Grand Sacerdoce ne doit pas nécessairement faire disparaître ces différences.
+Le Fonction sacerdotale du coven ne doit pas nécessairement faire disparaître ces différences.
 
 Il doit aider à trouver une juste proportion entre les intérêts concernés.
 
@@ -714,7 +714,7 @@ Un membre expérimenté du coven peut remarquer une faute.
 
 Une personne qui parle peu peut posséder un aperçu précieux.
 
-Le Grand Sacerdoce ne doit donc pas accorder de l'attention exclusivement aux voix les plus assurées.
+Le Fonction sacerdotale du coven ne doit donc pas accorder de l'attention exclusivement aux voix les plus assurées.
 
 Les membres moins bavards doivent aussi avoir la possibilité de partager leur opinion.
 
@@ -754,7 +754,7 @@ Un rite proposé peut ne pas être suffisamment sûr.
 
 Un changement organisationnel peut ne pas pouvoir être immédiatement mis en œuvre.
 
-Dans de telles circonstances, le Grand Sacerdoce doit expliquer la décision aussi clairement que possible.
+Dans de telles circonstances, le Fonction sacerdotale du coven doit expliquer la décision aussi clairement que possible.
 
 Les données confidentielles doivent être protégées.
 
@@ -780,7 +780,7 @@ Lorsque cela ne suffit pas, la question peut être soumise au conseil du coven.
 
 Lorsque la Grande Prêtresse ou le Grand Prêtre est lui-même impliqué dans le conflit, un autre personne compétente doit conduire le traitement.
 
-Le Grand Sacerdoce doit être prêt à faire évaluer aussi sa propre conduite.
+Le Fonction sacerdotale du coven doit être prêt à faire évaluer aussi sa propre conduite.
 
 Une autorité qui ne tolère aucune contestation est en tension avec l'Enseignement de la Sagesse Connaissante de Soi.
 
@@ -796,7 +796,7 @@ Ils peuvent commettre des fautes.
 
 Des intérêts personnels peuvent aussi entrer en collision.
 
-Le Grand Sacerdoce doit donc disposer de compétences suffisantes pour accompagner les conflits avec soin.
+Le Fonction sacerdotale du coven doit donc disposer de compétences suffisantes pour accompagner les conflits avec soin.
 
 Les personnes concernées doivent avoir la possibilité d'exposer leur point de vue.
 
@@ -830,7 +830,7 @@ Une personne peut être pardonnée et rester pourtant inapte à une certaine fon
 
 La Juste Proportion exige donc de distinguer la compréhension, la réparation, la confiance et la responsabilité.
 
-### 36. Le Grand Sacerdoce et l'obligation de rendre des comptes
+### 36. Le Fonction sacerdotale du coven et l'obligation de rendre des comptes
 
 Une Grande Prêtresse ou un Grand Prêtre doit être prêt à rendre des comptes de sa propre conduite.
 
@@ -860,9 +860,9 @@ Sa définition centrale est :
 
 Dahrena est une représentation de la Vie au sein du Divin.
 
-Les huit sphères de Vie peuvent aider le Grand Sacerdoce à réfléchir au développement de la communauté.
+Les huit sphères de Vie peuvent aider le Fonction sacerdotale du coven à réfléchir au développement de la communauté.
 
-| Sphère de Vie | Signification pour le Grand Sacerdoce |
+| Sphère de Vie | Signification pour le Fonction sacerdotale du coven |
 |---|---|
 | Origine | Reconnaître que chaque Sorcière existe déjà au sein du Divin |
 | Possibilité | Offrir de l'espace au développement personnel |
@@ -879,7 +879,7 @@ Elles ne changent pas le sens existant des huit sphères de Vie.
 
 Elles ne constituent pas non plus un parcours de leadership obligatoire.
 
-Le Grand Sacerdoce ne doit pas utiliser Dahrena pour classer les membres du coven dans un ordre hiérarchique de développement spirituel.
+Le Fonction sacerdotale du coven ne doit pas utiliser Dahrena pour classer les membres du coven dans un ordre hiérarchique de développement spirituel.
 
 ### 38. Colthara comme représentation d'un leadership conscient
 
@@ -887,7 +887,7 @@ Colthara est l'Arbre de la Conscientisation.
 
 Ses huit sphères sont la Perception, le Ressenti, la Reconnaissance, la Compréhension, la Connaissance de Soi, l'Aperçu, la Sagesse et l'Enrichissement.
 
-Pour le Grand Sacerdoce, le rapport entre la Connaissance de Soi et la Sagesse a une signification particulière.
+Pour le Fonction sacerdotale du coven, le rapport entre la Connaissance de Soi et la Sagesse a une signification particulière.
 
 Un dirigeant doit pouvoir percevoir les événements.
 
@@ -911,7 +911,7 @@ Mais la Sagesse reste liée à la Connaissance de Soi.
 
 L'Enrichissement représente la possibilité permanente de continuer à apprendre.
 
-Aucune Grande Prêtresse ni aucun Grand Prêtre n'atteint, par le Troisième Degré, une achèvement définitif de Colthara.
+Aucune Grande Prêtresse ni aucun Grand Prêtre n'atteint, par le Fonction sacerdotale, une achèvement définitif de Colthara.
 
 ### 39. Les Huit Ponts et la responsabilité du Transfert
 
@@ -919,7 +919,7 @@ Les Huit Ponts relient Dahrena et Colthara.
 
 Ils expriment le rapport réciproque entre l'Épanouissement et la Conscientisation.
 
-Au sein du Grand Sacerdoce, cette réciprocité est particulièrement importante.
+Au sein du Fonction sacerdotale du coven, cette réciprocité est particulièrement importante.
 
 Le dirigeant prend des décisions.
 
@@ -937,7 +937,7 @@ Ainsi, l'Épanouissement et la Conscientisation peuvent s'influencer continuelle
 
 Le Pont du Transfert a à cette occasion une signification particulière.
 
-Le Grand Sacerdoce transmet la Connaissance et la responsabilité rituelle aux générations suivantes de Sorcières.
+Le Fonction sacerdotale du coven transmet la Connaissance et la responsabilité rituelle aux générations suivantes de Sorcières.
 
 Ce Transfert ne doit pas consister uniquement à conserver des textes.
 
@@ -947,7 +947,7 @@ Les Huit Ponts existants restent inchangés.
 
 Ils ne sont pas transformés en nouveaux degrés ou en compétences hiérarchiques.
 
-### 40. Les Trois Piliers et le Grand Sacerdoce
+### 40. Les Trois Piliers et le Fonction sacerdotale du coven
 
 Les Trois Piliers sont :
 
@@ -957,7 +957,7 @@ Colthar — Le Pilier du Feu de Vie.
 
 Vareth — Le Pilier de la Force.
 
-Au sein du Grand Sacerdoce, ils peuvent rappeler la nécessité de relier l'un à l'autre l'examen intérieur, l'Épanouissement vivant et l'action responsable.
+Au sein du Fonction sacerdotale du coven, ils peuvent rappeler la nécessité de relier l'un à l'autre l'examen intérieur, l'Épanouissement vivant et l'action responsable.
 
 Dathra rappelle au dirigeant l'importance de la réflexion.
 
@@ -973,7 +973,7 @@ Elle ne change pas la structure définitive de Dahrena.
 
 La Voie de la Lune et la Voie du Soleil restent des possibilités équivalentes et simultanément disponibles.
 
-Le Grand Sacerdoce ne doit considérer aucune des deux Voies comme nécessairement supérieure.
+Le Fonction sacerdotale du coven ne doit considérer aucune des deux Voies comme nécessairement supérieure.
 
 Une Grande Prêtresse ou un Grand Prêtre peut avoir besoin de moments de contemplation.
 
@@ -987,7 +987,7 @@ Toutes deux peuvent se compléter.
 
 Elles ne sont pas réparties selon le sexe de l'officiant rituel.
 
-Elles ne forment pas non plus deux phases obligatoires du Grand Sacerdoce.
+Elles ne forment pas non plus deux phases obligatoires du Fonction sacerdotale du coven.
 
 ## SEPTIÈME PARTIE — LE GRAND SACERDOCE ET LE TRANSFERT DE LA TRADITION
 
@@ -1007,7 +1007,7 @@ Il contient les Huit Valeurs Fondamentales.
 
 Il contient l'Enseignement de la Juste Proportion et la Loi de l'Amour et de la Volonté.
 
-Le Grand Sacerdoce doit conserver ces textes avec soin.
+Le Fonction sacerdotale du coven doit conserver ces textes avec soin.
 
 Mais conserver ne signifie pas que chaque texte possède le même statut sans distinction.
 
@@ -1041,7 +1041,7 @@ De tels développements peuvent être précieux.
 
 Mais ils ne doivent pas être présentés, sans décision claire, comme un canon déjà établi.
 
-Le Grand Sacerdoce doit donc faire la distinction entre la préservation, l'interprétation et l'extension.
+Le Fonction sacerdotale du coven doit donc faire la distinction entre la préservation, l'interprétation et l'extension.
 
 ### 44. La responsabilité de la continuité rituelle
 
@@ -1071,7 +1071,7 @@ La Grande Prêtresse et le Grand Prêtre doivent veiller à ce que des usages co
 
 ### 45. La responsabilité de la formation
 
-Le Grand Sacerdoce peut être responsable de la formation des Sorcières débutantes.
+Le Fonction sacerdotale du coven peut être responsable de la formation des Sorcières débutantes.
 
 L'élève doit avoir suffisamment l'occasion de poser des questions.
 
@@ -1105,7 +1105,7 @@ Le candidat doit savoir quelles responsabilités y sont liées.
 
 Il ou elle doit aussi pouvoir décider librement.
 
-Le Grand Sacerdoce doit protéger la dignité du candidat.
+Le Fonction sacerdotale du coven doit protéger la dignité du candidat.
 
 Une Initiation doit être un engagement religieux conscient.
 
@@ -1117,7 +1117,7 @@ Une Grande Prêtresse ou un Grand Prêtre doit réaliser que sa propre fonction 
 
 La communauté doit aussi pouvoir continuer d'exister sans une personne déterminée.
 
-C'est pourquoi le Grand Sacerdoce doit réfléchir en temps utile au Transfert des responsabilités.
+C'est pourquoi le Fonction sacerdotale du coven doit réfléchir en temps utile au Transfert des responsabilités.
 
 D'autres Sorcières doivent avoir l'occasion de développer des compétences.
 
@@ -1135,7 +1135,7 @@ Il peut être une expression de la Sagesse.
 
 Au sein de la Wicca Dadhren-Coltha, un nouveau coven peut être fondé lorsqu'il existe pour cela suffisamment de compétence, de responsabilité et de clarté organisationnelle.
 
-Le Grand Sacerdoce peut jouer un rôle d'accompagnement à cette occasion.
+Le Fonction sacerdotale du coven peut jouer un rôle d'accompagnement à cette occasion.
 
 Mais la fondation de nouveaux covens ne doit pas être utilisée pour créer un réseau de pouvoir personnel illimité.
 
@@ -1171,7 +1171,7 @@ Il peut confondre son degré avec une preuve de Sagesse parfaite.
 
 Au sein de la Wicca Dadhren-Coltha, cette attitude doit être rejetée.
 
-Le Troisième Degré n'accorde aucune infaillibilité.
+Le Fonction sacerdotale n'accorde aucune infaillibilité.
 
 Il confirme une responsabilité de continuer à développer la Connaissance et la Connaissance de Soi.
 
@@ -1189,7 +1189,7 @@ Un enseignant ne doit pas non plus suggérer que l'élève ne peut pas connaîtr
 
 Le lien avec la Déesse et le Dieu ne dépend en effet pas d'un enseignant.
 
-Le Grand Sacerdoce doit rendre l'élève finalement plus autonome.
+Le Fonction sacerdotale du coven doit rendre l'élève finalement plus autonome.
 
 ### 51. Le danger du jugement infaillible
 
@@ -1203,7 +1203,7 @@ Le Grand Prêtre peut comprendre incomplètement un conflit.
 
 Tous deux peuvent posséder des informations insuffisantes.
 
-C'est pourquoi le Grand Sacerdoce doit être prêt à demander conseil.
+C'est pourquoi le Fonction sacerdotale du coven doit être prêt à demander conseil.
 
 Il doit reconnaître la possibilité que d'autres possèdent plus de Connaissance sur certains sujets.
 
@@ -1227,7 +1227,7 @@ Aucune Grande Prêtresse ni aucun Grand Prêtre ne doit être considéré comme 
 
 La Wicca Dadhren-Coltha reconnaît en effet que chaque Sorcière est une manifestation humaine des deux principes Divins.
 
-Le Grand Sacerdoce ne doit donc pas être utilisé pour placer une personne hors de toute critique.
+Le Fonction sacerdotale du coven ne doit donc pas être utilisé pour placer une personne hors de toute critique.
 
 ### 53. Le danger des structures de pouvoir cachées
 
@@ -1265,27 +1265,27 @@ La possibilité de renoncer volontairement à l'autorité peut être une express
 
 ## NEUVIÈME PARTIE — LA PRÉPARATION À LA TROISIÈME INITIATION
 
-### 55. Le Troisième Degré comme responsabilité particulière
+### 55. Le Fonction sacerdotale comme responsabilité particulière
 
-Le Troisième Degré sera, au sein de la Wicca Dadhren-Coltha, lié à la Consécration en Grande Prêtresse ou Grand Prêtre.
+Le Fonction sacerdotale sera, au sein de la Wicca Dadhren-Coltha, lié à la Consécration en Grande Prêtresse ou Grand Prêtre.
 
 Cette Consécration constitue un événement religieux important.
 
 Mais elle ne doit pas être présentée comme un achèvement définitif de l'Épanouissement personnel.
 
-Le Troisième Degré confirme que le candidat est suffisamment préparé pour assumer certaines responsabilités du Grand Sacerdoce.
+Le Fonction sacerdotale confirme que le candidat est suffisamment préparé pour assumer certaines responsabilités du Fonction sacerdotale du coven.
 
 Y appartiennent la compétence rituelle, la Connaissance, la Connaissance de Soi, l'expérience et la fiabilité éthique.
 
-Le candidat doit aussi comprendre que le Grand Sacerdoce n'accorde aucun pouvoir illimité.
+Le candidat doit aussi comprendre que le Fonction sacerdotale du coven n'accorde aucun pouvoir illimité.
 
-La Troisième Initiation ne sera donc pas exclusivement une cérémonie de reconnaissance.
+La Fonction sacerdotale du coven ne sera donc pas exclusivement une cérémonie de reconnaissance.
 
 Elle sera également une acceptation solennelle de la responsabilité.
 
 ### 56. La préparation nécessaire
 
-Un candidat au Grand Sacerdoce doit posséder suffisamment d'expérience de la pratique religieuse de la Wicca Dadhren-Coltha.
+Un candidat au Fonction sacerdotale du coven doit posséder suffisamment d'expérience de la pratique religieuse de la Wicca Dadhren-Coltha.
 
 Il ou elle doit comprendre la cosmologie.
 
@@ -1311,7 +1311,7 @@ Et le candidat doit être prêt à rendre des comptes de sa propre conduite.
 
 ### 57. L'évaluation du candidat
 
-L'évaluation d'un candidat au Troisième Degré doit se faire avec soin.
+L'évaluation d'un candidat à la fonction sacerdotale doit se faire avec soin.
 
 Elle ne doit pas dépendre exclusivement de la préférence personnelle d'un seul dirigeant.
 
@@ -1325,13 +1325,13 @@ Le candidat doit avoir l'occasion d'exposer ses propres questions et attentes.
 
 Lorsque le candidat n'est pas encore suffisamment préparé, cela doit être communiqué de manière respectueuse et compréhensible.
 
-Le Troisième Degré ne doit pas être utilisé comme récompense pour une loyauté personnelle envers une Grande Prêtresse ou un Grand Prêtre déterminé.
+Le Fonction sacerdotale ne doit pas être utilisé comme récompense pour une loyauté personnelle envers une Grande Prêtresse ou un Grand Prêtre déterminé.
 
 Il doit concerner la responsabilité effectivement acceptée.
 
-### 58. Le consentement libre au Grand Sacerdoce
+### 58. Le consentement libre au Fonction sacerdotale du coven
 
-Le candidat doit comprendre quel sens a le Troisième Degré.
+Le candidat doit comprendre quel sens a le Fonction sacerdotale.
 
 Il ou elle doit savoir quelles responsabilités peuvent y être liées.
 
@@ -1339,7 +1339,7 @@ Il doit aussi être clair qu'une Initiation supérieure ne garantit pas automati
 
 Le candidat doit avoir l'occasion de reporter le rite.
 
-Il ou elle peut refuser la Troisième Initiation.
+Il ou elle peut refuser la Fonction sacerdotale du coven.
 
 Ce refus ne doit pas être présenté comme un rejet de la Déesse ou du Dieu.
 
@@ -1347,11 +1347,11 @@ Le lien avec le Divin subsiste.
 
 Le Principe des Voies Libres reste applicable.
 
-### 59. Le Troisième Degré et l'apprentissage continu
+### 59. Le Fonction sacerdotale et l'apprentissage continu
 
 La Grande Prêtresse ou le Grand Prêtre reste élève de la Vie.
 
-Le Troisième Degré ne constitue pas une fin du développement de la Connaissance.
+Le Fonction sacerdotale ne constitue pas une fin du développement de la Connaissance.
 
 Il ne constitue pas une fin de la Connaissance de Soi.
 
@@ -1359,7 +1359,7 @@ Il ne constitue pas une fin de la Conscientisation.
 
 Il ne constitue pas non plus une fin de la possibilité de nouvelles Expériences.
 
-C'est pourquoi la Troisième Initiation ne doit pas rappeler au candidat exclusivement ses compétences.
+C'est pourquoi la Fonction sacerdotale du coven ne doit pas rappeler au candidat exclusivement ses compétences.
 
 Elle doit également lui rappeler la nécessité d'un Enrichissement continu.
 
@@ -1367,13 +1367,13 @@ Elle doit également lui rappeler la nécessité d'un Enrichissement continu.
 
 ### 60. Signification et place de ce rite
 
-Le rite original suivant est destiné à une Grande Prêtresse, un Grand Prêtre ou un candidat au Grand Sacerdoce qui souhaite examiner le sens du leadership religieux.
+Le rite original suivant est destiné à une Grande Prêtresse, un Grand Prêtre ou un candidat au Fonction sacerdotale du coven qui souhaite examiner le sens du leadership religieux.
 
 Il peut également être exécuté par une direction de coven existante comme reconfirmation annuelle de ses responsabilités.
 
-Ce rite n'accorde pas le Troisième Degré.
+Ce rite n'accorde pas le Fonction sacerdotale.
 
-Il ne constitue pas un substitut de la Troisième Initiation.
+Il ne constitue pas un substitut de la Fonction sacerdotale du coven.
 
 Son but est la reconnaissance consciente des limites de l'autorité religieuse.
 
@@ -1595,7 +1595,7 @@ Et ma Voie personnelle reste liée à la liberté des autres.
 
 L'officiant dit ensuite :
 
-Le véritable Grand Sacerdoce ne consiste pas dans le pouvoir de contrôler les autres, mais dans la Sagesse de porter la responsabilité sans détruire la liberté des autres.
+Le véritable Fonction sacerdotale du coven ne consiste pas dans le pouvoir de contrôler les autres, mais dans la Sagesse de porter la responsabilité sans détruire la liberté des autres.
 
 Le rite est clôturé.
 
@@ -1615,17 +1615,17 @@ Des erreurs pourront être commises.
 
 Des convictions existantes pourront aussi changer.
 
-C'est pourquoi le Grand Sacerdoce doit être porté par la volonté de continuer à apprendre.
+C'est pourquoi le Fonction sacerdotale du coven doit être porté par la volonté de continuer à apprendre.
 
 Un dirigeant qui se considère comme achevé court le danger de limiter son propre Épanouissement.
 
 Un dirigeant qui reste prêt à apprendre reconnaît l'Enrichissement continu de la Conscience.
 
-### 70. Le Grand Sacerdoce comme protection des Voies Libres
+### 70. Le Fonction sacerdotale du coven comme protection des Voies Libres
 
 Le Principe des Voies Libres constitue un principe fondamental de la Wicca Dadhren-Coltha.
 
-Ce principe doit aussi être protégé par le Grand Sacerdoce.
+Ce principe doit aussi être protégé par le Fonction sacerdotale du coven.
 
 Une Sorcière n'a pas besoin de recevoir chaque degré d'initiation.
 
@@ -1639,7 +1639,7 @@ La Grande Prêtresse et le Grand Prêtre doivent reconnaître cette liberté.
 
 Ils ne doivent pas présenter leur propre Voie comme la seule Voie possible.
 
-### 71. Le Grand Sacerdoce et la communauté
+### 71. Le Fonction sacerdotale du coven et la communauté
 
 Un coven ne consiste pas exclusivement en ses dirigeants.
 
@@ -1655,13 +1655,13 @@ D'autres encore peuvent assumer une responsabilité organisationnelle.
 
 Certains membres peuvent aussi avoir surtout besoin d'étude et de développement personnel.
 
-Le Grand Sacerdoce doit respecter ces différences.
+Le Fonction sacerdotale du coven doit respecter ces différences.
 
 Un coven sain n'est pas une communauté dans laquelle seuls les dirigeants ont de l'importance.
 
 C'est une communauté dans laquelle les différents membres peuvent contribuer de manière équitable.
 
-### 72. Le Grand Sacerdoce et l'avenir
+### 72. Le Fonction sacerdotale du coven et l'avenir
 
 La Wicca Dadhren-Coltha est une tradition religieuse vivante.
 
@@ -1677,7 +1677,7 @@ De nouvelles découvertes scientifiques peuvent clarifier ou corriger des repré
 
 De nouvelles circonstances sociales peuvent aussi entraîner d'autres responsabilités pratiques.
 
-Le Grand Sacerdoce doit donc distinguer la protection du canon de la nécessité de gérer le changement de manière responsable.
+Le Fonction sacerdotale du coven doit donc distinguer la protection du canon de la nécessité de gérer le changement de manière responsable.
 
 La tradition ne doit pas devenir un prétexte pour mettre fin à la recherche.
 
@@ -1685,13 +1685,13 @@ Le changement ne doit pas non plus devenir un prétexte pour remplacer impercept
 
 L'Ordre et le Chaos restent complémentaires.
 
-### 73. Le Grand Sacerdoce et la Déesse éternelle
+### 73. Le Fonction sacerdotale du coven et la Déesse éternelle
 
 La Déesse éternelle représente le Cycle Universel continu.
 
 Sa Conscience croît grâce aux Expériences des êtres vivants.
 
-Le Grand Sacerdoce peut comprendre cette représentation cosmologique comme un rappel du sens du développement continu.
+Le Fonction sacerdotale du coven peut comprendre cette représentation cosmologique comme un rappel du sens du développement continu.
 
 Aucun dirigeant humain ne possède toutes les Expériences.
 
@@ -1699,15 +1699,15 @@ Aucun dirigeant humain n'englobe toute la Conscience Universelle.
 
 Aucun dirigeant humain ne peut clore définitivement l'Enrichissement continu.
 
-C'est pourquoi le Grand Sacerdoce doit rester ouvert aux nouvelles Expériences et aux nouveaux Aperçus.
+C'est pourquoi le Fonction sacerdotale du coven doit rester ouvert aux nouvelles Expériences et aux nouveaux Aperçus.
 
-### 74. Le Grand Sacerdoce et le Dieu Porteur de Lumière
+### 74. Le Fonction sacerdotale du coven et le Dieu Porteur de Lumière
 
 Le Dieu Porteur de Lumière représente la Révélation des Possibilités.
 
 Son Cycle mythique annuel rappelle la naissance, l'Épanouissement, l'Expérience, la mort et la renaissance.
 
-Le Grand Sacerdoce peut y reconnaître un rappel symbolique de la possibilité de lâcher prise d'anciennes formes et de développer de nouvelles formes.
+Le Fonction sacerdotale du coven peut y reconnaître un rappel symbolique de la possibilité de lâcher prise d'anciennes formes et de développer de nouvelles formes.
 
 Un dirigeant doit pouvoir reconnaître quand une certaine responsabilité doit être transférée.
 
@@ -1719,13 +1719,13 @@ Le Dieu Porteur de Lumière rappelle que la Volonté ne doit pas être exclusive
 
 Elle peut également être tournée vers la possibilité de permettre un Épanouissement ultérieur.
 
-### 75. Le Grand Sacerdoce et l'Enrichissement continu
+### 75. Le Fonction sacerdotale du coven et l'Enrichissement continu
 
 Au sein de Colthara, l'Enrichissement forme la sphère centrale.
 
 Il représente la croissance continue de la Conscience.
 
-Le Grand Sacerdoce doit donc être compris comme une responsabilité au sein de ce mouvement continu.
+Le Fonction sacerdotale du coven doit donc être compris comme une responsabilité au sein de ce mouvement continu.
 
 La Grande Prêtresse peut apprendre de ses élèves.
 
@@ -1737,7 +1737,7 @@ Tous deux peuvent développer de nouveaux aperçus.
 
 Ils peuvent aussi apprendre de personnes en dehors de leur propre tradition religieuse.
 
-Le Troisième Degré ne constitue pas une fin à cet Enrichissement.
+Le Fonction sacerdotale ne constitue pas une fin à cet Enrichissement.
 
 Il confirme justement une responsabilité particulière de continuer à le rendre possible.
 
@@ -1745,11 +1745,11 @@ Il confirme justement une responsabilité particulière de continuer à le rendr
 
 ### 76. La Déclaration de la Grande Prêtresse et du Grand Prêtre responsables
 
-La déclaration suivante constitue un résumé original du sens du Grand Sacerdoce au sein de la Wicca Dadhren-Coltha.
+La déclaration suivante constitue un résumé original du sens du Fonction sacerdotale du coven au sein de la Wicca Dadhren-Coltha.
 
-Elle peut être utilisée comme réflexion personnelle, comme partie d'une réunion de coven ou comme texte préparatoire à la Troisième Initiation.
+Elle peut être utilisée comme réflexion personnelle, comme partie d'une réunion de coven ou comme texte préparatoire à la Fonction sacerdotale du coven.
 
-#### La Déclaration du Grand Sacerdoce
+#### La Déclaration du Fonction sacerdotale du coven
 
 Je suis une Sorcière au sein du Divin.
 
@@ -1845,13 +1845,13 @@ Je reconnaîtrai la Sagesse comme Guide.
 
 Et la Compassion comme Cœur.
 
-Car le Grand Sacerdoce n'est pas une élévation au-dessus de la Vie.
+Car le Fonction sacerdotale du coven n'est pas une élévation au-dessus de la Vie.
 
 C'est une responsabilité particulière au sein du Divin.
 
-### 77. Réflexion finale — Le véritable sens du Grand Sacerdoce
+### 77. Réflexion finale — Le véritable sens du Fonction sacerdotale du coven
 
-Le Grand Sacerdoce constitue une responsabilité importante au sein de la Wicca Dadhren-Coltha.
+Le Fonction sacerdotale du coven constitue une responsabilité importante au sein de la Wicca Dadhren-Coltha.
 
 Il peut concerner la direction rituelle.
 
@@ -1887,7 +1887,7 @@ Et la Loi de l'Amour et de la Volonté reste le principe central de leur action.
 
 C'est pourquoi ce chapitre se termine par la formulation philosophique définitive suivante :
 
-Le Grand Sacerdoce au sein de la Wicca Dadhren-Coltha est l'acceptation consciente et volontaire d'une responsabilité particulière pour la direction rituelle, l'accompagnement religieux, le Transfert de la Connaissance et la protection de la liberté de la communauté. Il n'accorde aucune valeur humaine supérieure, aucune Sagesse parfaite et aucun pouvoir illimité. Il est porté par la Connaissance, la Connaissance de Soi, l'Amour, la Compassion et la recherche continue de la Juste Proportion.
+Le Fonction sacerdotale du coven au sein de la Wicca Dadhren-Coltha est l'acceptation consciente et volontaire d'une responsabilité particulière pour la direction rituelle, l'accompagnement religieux, le Transfert de la Connaissance et la protection de la liberté de la communauté. Il n'accorde aucune valeur humaine supérieure, aucune Sagesse parfaite et aucun pouvoir illimité. Il est porté par la Connaissance, la Connaissance de Soi, l'Amour, la Compassion et la recherche continue de la Juste Proportion.
 
 ### Droits d'auteur et mention de droit d'auteur
 

@@ -218,9 +218,9 @@ Ils doivent aussi être prêts à rendre des comptes de leur conduite.
 
 Pour un coven qui souhaite entretenir de manière autonome la pratique initiatique complète, une compétence rituelle appropriée est en outre nécessaire.
 
-Le Troisième Degré constitue au sein de la Wicca Dadhren-Coltha la Consécration au Grand Sacerdoce.
+Le Fonction sacerdotale constitue au sein de la Wicca Dadhren-Coltha la Consécration au Fonction sacerdotale du coven.
 
-Mais le Troisième Degré n'accorde pas automatiquement chaque compétence organisationnelle ou initiatique.
+Mais le Fonction sacerdotale n'accorde pas automatiquement chaque compétence organisationnelle ou initiatique.
 
 La compétence pour fonder un coven, le diriger et exécuter seul des Initiations doit donc être clairement distinguée et confiée conformément aux accords en vigueur.
 
@@ -250,7 +250,7 @@ Le coven peut alors continuer d'exister.
 
 ### 10. La fondation par plusieurs Grandes Prêtresses ou Grands Prêtres
 
-Un coven peut également être fondé par plusieurs Sorcières du Troisième Degré.
+Un coven peut également être fondé par plusieurs Sorcières de la fonction sacerdotale.
 
 Elles peuvent assumer collectivement la responsabilité religieuse.
 

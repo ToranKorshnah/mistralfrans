@@ -2,13 +2,13 @@
 
 ## Livre VII — Le Livre de l'Initiation, de la Consécration Sacerdotale et de la Pratique du Coven
 
-# Chapitre 6 — La Première Initiation : L'Union Consciente
+# Chapitre 6 — La Initiation à la Sorcière : L'Union Consciente
 
 Le premier rite d'initiation complet de la Wicca Dadhren-Coltha : la reconnaissance solennelle de la Déesse et du Dieu, l'union consciente avec le Divin, les Huit Valeurs Fondamentales et l'acceptation volontaire des premières responsabilités sacerdotales.
 
-### 1. Introduction — Le sens de la Première Initiation
+### 1. Introduction — Le sens de la Initiation à la Sorcière
 
-La Première Initiation constitue, au sein de la Wicca Dadhren-Coltha, un moment important dans la vie religieuse de la Sorcière.
+La Initiation à la Sorcière constitue, au sein de la Wicca Dadhren-Coltha, un moment important dans la vie religieuse de la Sorcière.
 
 C'est la première affirmation rituelle formelle de l'union consciente avec la Déesse et le Dieu au sein d'une communauté initiée.
 
@@ -20,7 +20,7 @@ La Conscience Universelle est Sa propre Conscience.
 
 Le Dieu, le Porteur de Lumière, est né d'Elle et révèle de nouvelles Possibilités.
 
-La Première Initiation ne change pas cette réalité cosmique.
+La Initiation à la Sorcière ne change pas cette réalité cosmique.
 
 Elle ne crée aucune nouvelle essence divine.
 
@@ -38,19 +38,19 @@ Il peut participer au développement et au Transfert ultérieurs de la tradition
 
 Mais cette reconnaissance ne doit jamais être confondue avec l'infaillibilité.
 
-C'est pourquoi le principe central de la Première Initiation est :
+C'est pourquoi le principe central de la Initiation à la Sorcière est :
 
-La Première Initiation ne rend pas la Sorcière plus divine. Elle confirme son union consciente avec la Déesse et le Dieu et sa volonté volontaire de développer la Connaissance, la Connaissance de Soi, l'Amour et la responsabilité au sein de la communauté.
+La Initiation à la Sorcière ne rend pas la Sorcière plus divine. Elle confirme son union consciente avec la Déesse et le Dieu et sa volonté volontaire de développer la Connaissance, la Connaissance de Soi, l'Amour et la responsabilité au sein de la communauté.
 
-### 2. La place de la Première Initiation au sein de la structure des degrés
+### 2. La place de la Initiation à la Sorcière au sein de la structure des degrés
 
-Au sein de la Wicca gardnerienne et alexandrine historique, le Premier Degré forme généralement l'adhésion formelle au sacerdoce initiatique de la tradition.
+Au sein de la Wicca gardnerienne et alexandrine historique, le Sorcière forme généralement l'adhésion formelle au sacerdoce initiatique de la tradition.
 
 La Wicca Dadhren-Coltha peut utiliser cette structure historique comme inspiration.
 
 Au sein de sa propre philosophie, une distinction claire doit pourtant être faite entre la dignité religieuse et la responsabilité rituelle.
 
-La Première Initiation peut reconnaître le candidat comme une Sorcière du Premier Degré.
+La Initiation à la Sorcière peut reconnaître le candidat comme une Sorcière de la Sorcière.
 
 Il peut ainsi également être reconnu comme Prêtresse ou Prêtre au sein de la propre tradition.
 
@@ -58,7 +58,7 @@ Cette reconnaissance concerne sa place et ses responsabilités au sein du coven.
 
 Elle ne signifie pas que l'initié se situerait désormais au-dessus des personnes non initiées.
 
-Elle ne signifie pas non plus que le Premier Degré constituerait nécessairement le premier de huit niveaux de développement cosmologiques.
+Elle ne signifie pas non plus que le Sorcière constituerait nécessairement le premier de huit niveaux de développement cosmologiques.
 
 Les huit sphères de Dahrena et de Colthara restent des possibilités autonomes d'Épanouissement et de Prise de Conscience.
 
@@ -66,13 +66,13 @@ Ce ne sont pas des degrés d'initiation.
 
 Pour ce rite original, la définition de travail suivante est donc adoptée :
 
-Le Premier Degré est la reconnaissance formelle d'un lien religieux conscient et l'acceptation des premières responsabilités sacerdotales au sein de la Wicca Dadhren-Coltha.
+Le Sorcière est la reconnaissance formelle d'un lien religieux conscient et l'acceptation des premières responsabilités sacerdotales au sein de la Wicca Dadhren-Coltha.
 
 L'élaboration ultérieure de la structure des degrés aura lieu dans les chapitres suivants.
 
-### 3. Les conditions de la Première Initiation
+### 3. Les conditions de la Initiation à la Sorcière
 
-La Première Initiation ne doit avoir lieu que lorsque le candidat et le coven consentent tous deux consciemment et volontairement.
+La Initiation à la Sorcière ne doit avoir lieu que lorsque le candidat et le coven consentent tous deux consciemment et volontairement.
 
 Le candidat a eu à l'avance l'occasion d'étudier les principes religieux.
 
@@ -108,7 +108,7 @@ Il ne doit pas donner lieu à l'humiliation, à la contrainte ou aux abus.
 
 Le candidat n'est pas bandé les yeux, ligoté, déshabillé ou soumis à une épreuve corporelle sans consentement préalable, spécifique et volontaire.
 
-De tels actes ne sont pas nécessaires pour la Première Initiation originale de la Wicca Dadhren-Coltha.
+De tels actes ne sont pas nécessaires pour la Initiation à la Sorcière originale de la Wicca Dadhren-Coltha.
 
 Le rite peut être exécuté entièrement vêtu et sans contact corporel.
 
@@ -128,7 +128,7 @@ Un candidat qui décide d'interrompre l'Initiation conserve sa dignité et sa pl
 
 ### 5. Le sens rituel des Deux Cercles
 
-La Première Initiation a lieu de préférence au sein de l'espace rituel des Deux Cercles.
+La Initiation à la Sorcière a lieu de préférence au sein de l'espace rituel des Deux Cercles.
 
 Anemara est le Cercle Extérieur des Huit Vents.
 
@@ -148,7 +148,7 @@ Il pénètre dans l'espace rituel pour confirmer consciemment son lien déjà ex
 
 ### 6. Le sens des Huit Valeurs Fondamentales lors de l'Initiation
 
-Les Huit Valeurs Fondamentales forment le cœur éthique de la Première Initiation.
+Les Huit Valeurs Fondamentales forment le cœur éthique de la Initiation à la Sorcière.
 
 Ce sont :
 
@@ -188,7 +188,7 @@ Toutes deux possèdent huit sphères.
 
 Leur interconnexion est exprimée par les Huit Ponts.
 
-Lors de la Première Initiation, les deux Arbres sont reconnus.
+Lors de la Initiation à la Sorcière, les deux Arbres sont reconnus.
 
 Le candidat confirme que la Vie et la Conscience offrent continuellement des possibilités de développement.
 
@@ -240,7 +240,7 @@ Le sens symbolique est préservé à cette occasion.
 
 ### 10. Les objets rituels
 
-Pour la Première Initiation originale, les objets suivants peuvent être utilisés :
+Pour la Initiation à la Sorcière originale, les objets suivants peuvent être utilisés :
 
 Une image ou un symbole de la Déesse.
 
@@ -256,7 +256,7 @@ Huit bougies ou d'autres symboles pour les Huit Valeurs Fondamentales.
 
 Un Livre des Ombres rituel.
 
-Une simple corde, un ruban ou un autre signe de reconnaissance pour le Premier Degré.
+Une simple corde, un ruban ou un autre signe de reconnaissance pour le Sorcière.
 
 Un espace sûr dans lequel les Deux Cercles peuvent être symboliquement formés.
 
@@ -268,7 +268,7 @@ Un couteau rituel n'est pas nécessaire pour l'Initiation.
 
 Une bougie électrique peut aussi être utilisée lorsque le feu nu est dangereux.
 
-## Le Rite Complet de la Première Initiation
+## Le Rite Complet de la Initiation à la Sorcière
 
 ### 11. Première phase — La préparation de l'espace rituel
 
@@ -950,7 +950,7 @@ Et que la Compassion reste mon Cœur.
 
 ### 27. Dix-septième phase — La déclaration solennelle de la libre Volonté
 
-C'est le moment central de la Première Initiation.
+C'est le moment central de la Initiation à la Sorcière.
 
 La Sorcière qui initie demande :
 
@@ -996,7 +996,7 @@ Oui. Ma Volonté restera reliée à la responsabilité.
 
 La Sorcière qui initie demande :
 
-Souhaites-tu recevoir la Première Initiation de la Wicca Dadhren-Coltha ?
+Souhaites-tu recevoir la Initiation à la Sorcière de la Wicca Dadhren-Coltha ?
 
 Le candidat répond :
 
@@ -1058,7 +1058,7 @@ Aujourd'hui, vous choisissez de servir consciemment cette Vie.
 
 Ensuite, la Sorcière qui initie prononce la formule centrale d'initiation :
 
-Je vous reconnais comme Sorcière initiée du Premier Degré au sein de la Wicca Dadhren-Coltha, et comme Prêtresse ou Prêtre dans le cadre des responsabilités liées à ce Degré.
+Je vous reconnais comme Sorcière initiée de la Sorcière au sein de la Wicca Dadhren-Coltha, et comme Prêtresse ou Prêtre dans le cadre des responsabilités liées à ce Degré.
 
 Que Votre Connaissance croisse.
 
@@ -1086,7 +1086,7 @@ Ce n'est pas une preuve d'une dignité divine plus élevée.
 
 La Sorcière qui initie dit :
 
-Reçois ce signe de Votre Première Initiation.
+Reçois ce signe de Votre Initiation à la Sorcière.
 
 Non comme une couronne de pouvoir.
 
@@ -1110,7 +1110,7 @@ Je reçois ce signe comme un souvenir de mon lien et de ma responsabilité.
 
 La nouvelle initiée dit :
 
-Je suis une Sorcière du Premier Degré au sein de la Wicca Dadhren-Coltha.
+Je suis une Sorcière de la Sorcière au sein de la Wicca Dadhren-Coltha.
 
 Mais je ne suis pas plus divine que les autres.
 
@@ -1142,7 +1142,7 @@ Et j'appliquerai les Huit Valeurs Fondamentales dans la mesure de mes moyens.
 
 Le coven dit ensemble :
 
-Nous Te accueillons comme Sorcière initiée du Premier Degré.
+Nous Te accueillons comme Sorcière initiée de la Sorcière.
 
 Nous reconnaissons Ta libre Volonté.
 
@@ -1310,7 +1310,7 @@ Anemara est ouvert.
 
 La Sorcière qui initie dit :
 
-La Première Initiation est accomplie.
+La Initiation à la Sorcière est accomplie.
 
 Une Sorcière a confirmé consciemment son lien déjà existant avec le Divin.
 
@@ -1334,11 +1334,11 @@ L'Amour est la Loi, la Volonté est sa Force, la Sagesse son Guide, la Compassio
 
 Le rite est terminé.
 
-## Le Sens de la Première Initiation
+## Le Sens de la Initiation à la Sorcière
 
 ### 39. Le sens religieux après le rite
 
-Après la Première Initiation, la Sorcière est reconnue au sein du coven concerné comme initiée du Premier Degré.
+Après la Initiation à la Sorcière, la Sorcière est reconnue au sein du coven concerné comme initiée de la Sorcière.
 
 Elle peut recevoir certains droits rituels.
 
@@ -1356,11 +1356,11 @@ Elle ne lui confère pas non plus automatiquement le droit d'initier d'autres pe
 
 De tels pouvoirs doivent être réglés séparément.
 
-Cela évite que le sens du Premier Degré soit confondu avec les responsabilités de degrés supérieurs.
+Cela évite que le sens de la Sorcière soit confondu avec les responsabilités de degrés supérieurs.
 
-### 40. Le Premier Degré et le sacerdoce
+### 40. Le Sorcière et le sacerdoce
 
-Au sein de ce rite d'initiation proposé, le Premier Degré est lié à la reconnaissance comme Prêtresse ou Prêtre.
+Au sein de ce rite d'initiation proposé, le Sorcière est lié à la reconnaissance comme Prêtresse ou Prêtre.
 
 Cette reconnaissance doit être soigneusement comprise.
 
@@ -1380,9 +1380,9 @@ Le sacerdoce n'est donc pas un laissez-passer pour un pouvoir illimité.
 
 C'est une invitation à la servitude, à la responsabilité et à la Prise de Conscience continue.
 
-### 41. Le Premier Degré et la formation ultérieure
+### 41. Le Sorcière et la formation ultérieure
 
-La Première Initiation ne termine pas la formation.
+La Initiation à la Sorcière ne termine pas la formation.
 
 Elle peut inaugurer une nouvelle phase d'étude et de pratique rituelle.
 
@@ -1402,7 +1402,7 @@ La formation ultérieure n'a pas besoin d'être identique pour chaque initié.
 
 Le Principe des Voies Libres reste applicable.
 
-### 42. Le Premier Degré et la Connaissance de Soi
+### 42. Le Sorcière et la Connaissance de Soi
 
 L'Enseignement de la Sagesse Connaissante de Soi reste d'une importance fondamentale après l'Initiation.
 
@@ -1418,13 +1418,13 @@ Ces expériences peuvent être porteuses de sens.
 
 Mais elles ne doivent pas mener à croire que l'initié se situerait désormais au-dessus des autres.
 
-Le Premier Degré ne constitue aucune preuve de Sagesse parfaite.
+Le Sorcière ne constitue aucune preuve de Sagesse parfaite.
 
 C'est une reconnaissance d'un lien religieux conscient.
 
 Le développement ultérieur de la Connaissance de Soi reste nécessaire.
 
-### 43. Le Premier Degré et le Principe des Voies Libres
+### 43. Le Sorcière et le Principe des Voies Libres
 
 Même après l'Initiation, la Voie personnelle reste libre.
 
@@ -1446,9 +1446,9 @@ Le coven peut conclure des accords sur des responsabilités communes.
 
 Mais ces accords ne doivent pas détruire la liberté personnelle fondamentale.
 
-### 44. La Première Initiation et la Sorcière solitaire
+### 44. La Initiation à la Sorcière et la Sorcière solitaire
 
-La Première Initiation décrite dans ce chapitre est un rite formel de coven.
+La Initiation à la Sorcière décrite dans ce chapitre est un rite formel de coven.
 
 Elle confirme un lien religieux au sein d'une communauté initiée.
 
@@ -1468,11 +1468,11 @@ Cette distinction concerne la structure de la communauté.
 
 Elle ne signifie pas que la Sorcière solitaire serait inférieure.
 
-### 45. La Première Initiation et l'Enrichissement continu
+### 45. La Initiation à la Sorcière et l'Enrichissement continu
 
 Au sein de Colthara, l'Enrichissement représente la croissance continue de la Conscience.
 
-Cette croissance n'est pas achevée par la Première Initiation.
+Cette croissance n'est pas achevée par la Initiation à la Sorcière.
 
 La nouvelle initiée fera d'autres expériences.
 
@@ -1490,13 +1490,13 @@ Le Dieu parcourt son cycle annuel.
 
 La Sorcière reste elle aussi une partie de ce mouvement de Vie et de Prise de Conscience.
 
-La Première Initiation ne constitue donc aucune achèvement définitif.
+La Initiation à la Sorcière ne constitue donc aucune achèvement définitif.
 
 C'est un moment consciemment marqué au sein d'un développement continu.
 
 ### 46. Considération finale — La Naissance de l'Union Consciente
 
-La Première Initiation constitue, au sein de la Wicca Dadhren-Coltha, une confirmation solennelle d'un lien déjà existant.
+La Initiation à la Sorcière constitue, au sein de la Wicca Dadhren-Coltha, une confirmation solennelle d'un lien déjà existant.
 
 La Sorcière ne devient pas plus divine.
 
@@ -1524,11 +1524,11 @@ Et elle reconnaît la Loi de l'Amour et de la Volonté.
 
 Elle accepte ainsi la responsabilité de développer davantage sa Connaissance et sa Connaissance de Soi.
 
-La Première Initiation n'est donc pas une fin.
+La Initiation à la Sorcière n'est donc pas une fin.
 
 C'est un commencement conscient.
 
-#### La Déclaration de la Sorcière de Premier Degré
+#### La Déclaration de la Sorcière de Sorcière
 
 J'ai été initiée.
 
@@ -1588,7 +1588,7 @@ Car mon Initiation ne m'a pas élevé au-dessus de la Vie.
 
 Elle m'a rappelé consciemment ma place au sein du Divin.
 
-La véritable Première Initiation n'est pas la naissance d'un être humain supérieur, mais la confirmation consciente d'une Sorcière libre qui reconnaît son lien avec la Déesse et le Dieu et accepte la responsabilité de continuer continuellement à apprendre.
+La véritable Initiation à la Sorcière n'est pas la naissance d'un être humain supérieur, mais la confirmation consciente d'une Sorcière libre qui reconnaît son lien avec la Déesse et le Dieu et accepte la responsabilité de continuer continuellement à apprendre.
 
 ### Droits d'auteur et mention de droit d'auteur
 

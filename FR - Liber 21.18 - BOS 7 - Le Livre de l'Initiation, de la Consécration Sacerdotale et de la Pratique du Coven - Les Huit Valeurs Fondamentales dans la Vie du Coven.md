@@ -700,7 +700,7 @@ Il doit aussi être prêt à revoir une décision lorsque de nouveaux aperçus s
 
 La Sagesse demande donc de la minutie.
 
-### 36. La Sagesse et le Grand Sacerdoce
+### 36. La Sagesse et le Fonction sacerdotale du coven
 
 Une Grande Prêtresse ou un Grand Prêtre peut posséder beaucoup d'expérience religieuse.
 
