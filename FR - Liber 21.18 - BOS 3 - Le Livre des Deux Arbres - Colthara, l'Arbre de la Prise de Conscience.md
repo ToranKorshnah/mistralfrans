@@ -263,6 +263,10 @@ Ces différentes représentations géométriques ne se contredisent pas. Elles e
 
 Dahrena et Colthara conservent leur propre structure. Leur complémentarité n'exige pas une géométrie identique. Le Point Central de Dahrena renvoie à la Conscience Universelle. Le centre de Colthara montre son Enrichissement continuel.
 
+### Le centre comme Coltharion
+
+Dans la Carte des Cités des Deux Mondes (BOS 8, Addendum B), le centre de Colthara est appelé **Coltharion** — la cité-centre de l'Arbre de la Prise de Conscience. De Coltharion partent les seize Voies Libres vers les huit cités des Valeurs Fondamentales sur le cercle d'Anemara, et Coltharion est reliée par la Voie de la Lune et la Voie du Soleil à **Daharion**, le centre de Dahrena. L'Enrichissement reste la huitième sphère de conscience numérotée au centre de l'Arbre ; Coltharion est la désignation allégorique du même centre dans la Carte des Cités — ni neuvième sphère ni nouvelle structure. Le nom Coltharion est parent de **Colthara** et de **Colthar**, le Pilier du Feu de Vie : un seul ensemble symbolique.
+
 ### 5.13. Colthara et les Deux Expériences
 
 Au sein de la Wicca Dadhren-Coltha, deux formes complémentaires d'expérience sont distinguées. L'expérience personnelle. Et l'expérience universelle.

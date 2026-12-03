@@ -107,6 +107,10 @@ La Sorcière n'a pas besoin de voyager depuis une sphère extérieure vers le Po
 
 Le Point Central peut servir de point d'attention pour la reconnaissance de la Déesse Éternelle. Cette signification rituelle ne change pas la structure des huit sphères de vie. Le Point Central représente la réalité divine au sein de laquelle existent les huit sphères de vie.
 
+### Le Point Central comme Daharion
+
+Dans la Carte des Cités des Deux Mondes (BOS 8, Addendum B), ce Point Central de Dahrena est appelé **Daharion** — la cité-centre de l'Arbre de l'Épanouissement. De Daharion partent les seize Voies Libres vers les huit cités des Valeurs Fondamentales sur le cercle d'Anemara, et Daharion est reliée par la Voie de la Lune et la Voie du Soleil à **Coltharion**, le centre de Colthara. Le Point Central reste non numéroté et n'est pas une neuvième sphère ; le nom Daharion est une désignation allégorique du même point d'attention divin, non une nouvelle structure.
+
 ### 2.7. Les Trois Piliers de Dahrena
 
 Dahrena possède trois Piliers définitivement nommés : Dathra — Le Pilier de la Profondeur Colthar — Le Pilier du Feu de Vie Vareth — Le Pilier de la Force Ces Piliers appartiennent à la structure symbolique propre de la Wicca Dadhren-Coltha. Ils ne forment pas des sphères de vie séparées. Ils ne remplacent pas davantage les connexions internes de Dahrena.
@@ -130,6 +134,10 @@ Dathra, Colthar et Vareth sont des actions symboliques distinctes, mais complém
 ### Aucun modèle énergétique obligatoire
 
 Les Piliers peuvent être étudiés comparativement à côté d'autres systèmes ésotériques dans lesquels trois courants centraux apparaissent. Mais de telles comparaisons ne changent pas leur signification propre au sein de Dahrena. Dathra approfondit. Colthar inspire. Vareth donne la Force. Ensemble, elles soutiennent l'Épanouissement symbolique de la Vie.
+
+### Parente de noms avec l'Arbre de la Prise de Conscience
+
+Les noms des Trois Piliers s'inscrivent dans le langage symbolique propre des Deux Arbres : **Dathra** (Pilier de la Profondeur) avec **Dadhara**, **Colthar** (Pilier du Feu de Vie) avec **Colthara**, et **Vareth** (Pilier de la Force) avec **Varethion**, le Grand Bâton de Dahrena. Cette parenté exprime que les Piliers, l'Arbre et l'outil rituel forment un seul ensemble symbolique — sans que les Piliers deviennent des divinités ou des sphères séparées.
 
 ### 2.8. La Voie de la Lune
 
