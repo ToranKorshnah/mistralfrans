@@ -467,7 +467,7 @@ Les Voies Libres des Deux Arbres trouvent leur application allégorique dans la 
 
 *Les Ponts.* Les huit Ponts et leurs 28 connexions relient les mondes ; ce sont également des possibilités libres (§9.8).
 
-*Allégories.* Cités et Voies sont des allégories : point focal, jamais un ordre (§1.8–1.9). La Sorcière les parcourt librement et reste responsable de ses choix.
+*Demeures et allégories.* Les cités sont des demeures et des allégories ; les Voies sont des allégories : point focal, jamais un ordre (§1.8–1.9). La Sorcière les parcourt librement et reste responsable de ses choix.
 
 ### 9.26. L'Achèvement du Livre des Deux Arbres
 
