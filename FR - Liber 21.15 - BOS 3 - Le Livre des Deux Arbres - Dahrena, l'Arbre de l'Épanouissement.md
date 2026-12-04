@@ -109,7 +109,7 @@ Le Point Central peut servir de point d'attention pour la reconnaissance de la D
 
 ### Le Point Central comme Daharion
 
-Dans la Carte des Cités des Deux Mondes (BOS 8, Addendum B), ce Point Central de Dahrena est appelé **Daharion** — la cité-centre de l'Arbre de l'Épanouissement. De Daharion partent les seize Voies Libres vers les huit cités des Valeurs Fondamentales sur le cercle d'Anemara, et Daharion est reliée par la Voie de la Lune et la Voie du Soleil à **Coltharion**, le centre de Colthara. Le Point Central reste non numéroté et n'est pas une neuvième sphère ; le nom Daharion est une désignation allégorique du même point d'attention divin, non une nouvelle structure.
+Dans la Carte des Cités des Deux Mondes (BOS 8, Addendum B), ce Point Central de Dahrena est appelé **Daharion** — la cité-centre de l'Arbre de l'Épanouissement. De Daharion partent les seize Voies Libres vers les huit cités des Valeurs Fondamentales sur le cercle de Dadhara, et Daharion est reliée par la Voie de la Lune et la Voie du Soleil à **Coltharion**, le centre de Colthara. Le Point Central reste non numéroté et n'est pas une neuvième sphère ; le nom Daharion est une désignation allégorique du même point d'attention divin, non une nouvelle structure.
 
 ### 2.7. Les Trois Piliers de Dahrena
 

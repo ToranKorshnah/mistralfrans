@@ -463,7 +463,7 @@ Les Voies Libres des Deux Arbres trouvent leur application allégorique dans la 
 
 *Les deux centres.* Daharion est le centre de Dahrena, Coltharion le centre de Colthara ; ils sont reliés l'un à l'autre par la Voie de la Lune et la Voie du Soleil.
 
-*Les seize Voies de la Carte des Cités.* De Daharion et de Coltharion partent chacune huit Voies Libres vers les huit cités des Valeurs Fondamentales sur le cercle d'Anemara : Varethal, Nomara, Librana, Amphara, Philara, Sophara, Kharara et Apeirara. Une Voie est nommée d'après sa cité (la Voie de Varethal) ; des noms propres pour ces seize Voies pourront être fixés plus tard dans le BOS 8, Addendum B §B.4 — comme allégories, sans ordre de rang.
+*Les seize Voies de la Carte des Cités.* De Daharion et de Coltharion partent chacune huit Voies Libres vers les huit cités des Valeurs Fondamentales sur le cercle de Dadhara : Varethal, Nomara, Librana, Amphara, Philara, Sophara, Kharara et Apeirara. Une Voie est nommée d'après sa cité (la Voie de Varethal) ; des noms propres pour ces seize Voies pourront être fixés plus tard dans le BOS 8, Addendum B §B.4 — comme allégories, sans ordre de rang.
 
 *Les Ponts.* Les huit Ponts et leurs 28 connexions relient les mondes ; ce sont également des possibilités libres (§9.8).
 

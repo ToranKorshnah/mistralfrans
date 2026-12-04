@@ -265,7 +265,7 @@ Dahrena et Colthara conservent leur propre structure. Leur complémentarité n'e
 
 ### Le centre comme Coltharion
 
-Dans la Carte des Cités des Deux Mondes (BOS 8, Addendum B), le centre de Colthara est appelé **Coltharion** — la cité-centre de l'Arbre de la Prise de Conscience. De Coltharion partent les seize Voies Libres vers les huit cités des Valeurs Fondamentales sur le cercle d'Anemara, et Coltharion est reliée par la Voie de la Lune et la Voie du Soleil à **Daharion**, le centre de Dahrena. L'Enrichissement reste la huitième sphère de conscience numérotée au centre de l'Arbre ; Coltharion est la désignation allégorique du même centre dans la Carte des Cités — ni neuvième sphère ni nouvelle structure. Le nom Coltharion est parent de **Colthara** et de **Colthar**, le Pilier du Feu de Vie : un seul ensemble symbolique.
+Dans la Carte des Cités des Deux Mondes (BOS 8, Addendum B), le centre de Colthara est appelé **Coltharion** — la cité-centre de l'Arbre de la Prise de Conscience. De Coltharion partent les seize Voies Libres vers les huit cités des Valeurs Fondamentales sur le cercle de Dadhara, et Coltharion est reliée par la Voie de la Lune et la Voie du Soleil à **Daharion**, le centre de Dahrena. L'Enrichissement reste la huitième sphère de conscience numérotée au centre de l'Arbre ; Coltharion est la désignation allégorique du même centre dans la Carte des Cités — ni neuvième sphère ni nouvelle structure. Le nom Coltharion est parent de **Colthara** et de **Colthar**, le Pilier du Feu de Vie : un seul ensemble symbolique.
 
 ### 5.13. Colthara et les Deux Expériences
 
